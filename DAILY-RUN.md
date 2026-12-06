@@ -32,6 +32,16 @@ Reels: 3 a week at 8 PM, 30–60 s, 1080x1920, Facebook type "reel":
 Save to reels/DATE-name.mp4, push, then schedule with assets [{video:{url, metadata:{title}}}].
 Ready: Tue 8 Dec reel: reels/2026-12-08-visa-eoi.mp4 (SkillSelect → ImmiAccount explainer).
 
+## Australian compliance checklist (Binod's standing rule: apply to EVERY post, reel and image, every run)
+- [ ] Copyright: only my own original graphics/text, Binod's own footage, or properly licensed material. No reposted videos, news photos, screenshots of articles, or copyrighted music (reels use silent or royalty-free/licensed audio only). Summarise news in own words; never copy article text.
+- [ ] Defamation: report facts as reported by named sources; no accusations, insults or speculation about identifiable people or businesses; criminal matters only as charged/convicted per the source, with "alleged" where applicable.
+- [ ] Privacy Act / consent: no names, faces, phone numbers or addresses of private people without their consent. Filmed or event content needs consent from people clearly shown (Binod confirms); blur or skip anyone who hasn't agreed; extra care with children.
+- [ ] Migration advice: general information only, from official sources (Home Affairs, legislation). Every visa post/reel ends with: "General information only, not migration advice. Talk to a registered migration agent (MARA) for your situation." Never tell a specific person what to apply for (immigration assistance needs MARA registration). Same caution for tax/legal topics.
+- [ ] Australian Consumer Law: no false or misleading claims; community listings carry "Listings are posted by members. Check details yourself; the page doesn't verify or endorse them." Remove clear scams. No price/job claims we can't back.
+- [ ] eSafety + Meta Community Standards: no hate, harassment, graphic violence, misinformation or dangerous content; sensitive news (deaths, disasters) written respectfully without graphic detail.
+- [ ] Sponsored/paid collabs: disclose clearly (#ad / "Paid partnership" / Meta branded content tool). Binod must tell me if any post is paid or gifted.
+- [ ] Gambling, alcohol, health claims: avoid promoting; no medical/financial advice. Horoscope always marked "मनोरञ्जनका लागि मात्र" (for entertainment only).
+
 ## Writing rules
 - All text original, never copied. Facts only from real sources found by web search.
 - Write in Nepali or mixed Nepali/English (Devanagari), friendly, ending with a question or "शेयर गर्नुहोस्".
