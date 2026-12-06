@@ -5,7 +5,7 @@ Buffer free plan: max 10 scheduled posts at once, so each day is scheduled in tw
 
 ## Evening run (~6:45 PM Perth) — prepares TOMORROW
 1. Research fresh news (web search): Nepal news, Australian visa/immigration, working in Australia, Nepali diaspora worldwide. Avoid repeating stories from earlier batches.
-2. Write 15 news posts + 1 horoscope (Aajako Rashifal, 12 rashi, original, "for fun" note). English. All text original, never copied; each news post links its source.
+2. Write 15 news posts (English) + 1 horoscope. HOROSCOPE (person's request 6 Dec): all 12 rashi written in NEPALI (Devanagari) ON THE IMAGE, not in the caption. Save 12 lines as rashifal/YYYY-MM-DD.json (order मेष..मीन, each <= ~60 chars), render with `python3 horo.py YYYY-MM-DD/horoscope.png "<वार>, <दिन> <महिना> <साल> (Nepali digits)" rashifal/YYYY-MM-DD.json` (1080x1350). Caption: short Nepali line only, e.g. "🌞 शुभ प्रभात! आजको राशिफल हेर्नुहोस् ✨ (मनोरञ्जनका लागि मात्र) #Rashifal #NepaleseInPerth". All text original, never copied; each news post links its source.
 3. Images: ONLY original graphics generated with make.py / horo.py in the GitHub repo binodshrestha1992/nepaleseinperth-images (no stock or news photos). Push to folder YYYY-MM-DD/; URL https://raw.githubusercontent.com/binodshrestha1992/nepaleseinperth-images/main/YYYY-MM-DD/post-NN.png
 4. Save batch to /mnt/project-files/posts/YYYY-MM-DD-batch.md
 5. Schedule round 1 in Buffer (customScheduled, Facebook type post): horoscope 6:30 AM, news 1–9 at 7:00–15:00 hourly.
