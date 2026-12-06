@@ -17,13 +17,20 @@ Link-style English news posts reach ~28 people with 0 reactions. The one video r
 | 8:00 PM | News #3 (or a reel on reel days) |
 | 9:00 PM | Community question that invites comments (Nepali/mixed) |
 
-Weekly community rota at 7 PM: Mon = Perth Community Board (rooms/jobs/buy-sell, "comment your listing"); Tue = "Ask anything" (visa/work/living Q&A); Wed = newcomer tips thread; Thu = recipe/food question; Fri = weekend plans/events in Perth; Sat = photo share ("share your Nepal photo"); Sun = shout-out to community businesses.
+Weekly community rota at 7 PM: Mon = Perth Community Board (rooms/jobs/buy-sell, "comment your listing"); Tue = newcomer tips thread; Wed = shout-out to a community business/club; Thu = recipe/food question; Fri = "This weekend in Perth": local Nepali events (associations, restaurants, Nepalese United FC, cricket clubs, temples), researched by web search; Sat = photo share ("share your Nepal photo"); Sun = SUNDAY VISA Q&A (recurring hook): invite visa/work questions in comments; next Sunday answer the common ones with general info from official sources + "talk to a registered migration agent" (never personal migration advice).
 
-Reels: 3 a week (Tue, Thu, Sat at 8 PM), 30–60 s, 1080x1920, Facebook type "reel":
+Competitor lesson (Dec 2026): Perth Nepal (13K followers) grows on casual real-people reels and local events; news alone doesn't grow pages (SBS Nepali reels < 1.5K views). So lean local and human.
+
+Collab/tagging: Buffer's free API can't send Facebook collab invites or reliably tag pages. Write the organisation's name in the caption (e.g. "Nepalese United FC") and list in the batch file which pages to tag/collab; Binod adds the tag or collab invite on Facebook after it posts (or ask him for page IDs to use annotations).
+
+Reels: 3 a week at 8 PM, 30–60 s, 1080x1920, Facebook type "reel":
+- Tue = explainer reel ("what this visa/work change means for you", reel_points.py)
+- Thu = PERTH LIFE reel from Binod's own phone footage (he uploads clips; edit with ffmpeg: trim to 30–60 s, vertical crop, Nepali/English captions burned in, push to reels/). If no footage arrived, ask him in the thread once and use a rashifal reel instead. Shot ideas: momo/thali at a Nepali restaurant, Kings Park/beach sunset with Nepali friends, a cricket/futsal game, a Nepali grocery haul, a community event, "a day in my life working in Perth".
+- Sat = "THIS WEEK IN PERTH" reel (recurring hook): 4–6 slides of the week's Nepali-community events/news in Perth (reel_points.py with tag "THIS WEEK IN PERTH").
 - reel_rashifal.py OUT.mp4 "<Nepali date>" rashifal/DATE.json (rashifal reel)
 - reel_points.py OUT.mp4 spec.json ("what this visa change means for you" etc., 3–6 points)
 Save to reels/DATE-name.mp4, push, then schedule with assets [{video:{url, metadata:{title}}}].
-A reel is ready for Tue 8 Dec: reels/2026-12-08-visa-eoi.mp4 (SkillSelect → ImmiAccount explainer).
+Ready: Tue 8 Dec reel: reels/2026-12-08-visa-eoi.mp4 (SkillSelect → ImmiAccount explainer).
 
 ## Writing rules
 - All text original, never copied. Facts only from real sources found by web search.
