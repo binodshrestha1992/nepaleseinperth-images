@@ -29,7 +29,7 @@ Reels: 3 a week at 8 PM, 30–60 s, 1080x1920, Facebook type "reel":
 - Sat = "THIS WEEK IN PERTH" reel (recurring hook): 4–6 slides of the week's Nepali-community events/news in Perth (reel_points.py with tag "THIS WEEK IN PERTH").
 - reel_rashifal.py OUT.mp4 "<Nepali date>" rashifal/DATE.json (rashifal reel)
 - reel_points.py OUT.mp4 spec.json ("what this visa change means for you" etc., 3–6 points)
-Save to reels/DATE-name.mp4, push, then schedule with assets [{video:{url, metadata:{title}}}].
+Reels now include a Nepali AI voiceover (voice.py: Piper TTS, voice ne-google-medium from OpenSLR 43, CC BY-SA 4.0) and an ORIGINAL generated music pad; add `--no-voice` to skip. Every reel caption must include: "🔊 AI-generated Nepali voice (Piper TTS / OpenSLR, CC BY-SA 4.0)". If Binod sends his own voice recording, use it instead of TTS (sync per slide) and drop that line. Save to reels/DATE-name.mp4, push, then schedule with assets [{video:{url, metadata:{title}}}].
 Ready: Tue 8 Dec reel: reels/2026-12-08-visa-eoi.mp4 (SkillSelect → ImmiAccount explainer).
 
 ## Australian compliance checklist (Binod's standing rule: apply to EVERY post, reel and image, every run)
@@ -39,6 +39,7 @@ Ready: Tue 8 Dec reel: reels/2026-12-08-visa-eoi.mp4 (SkillSelect → ImmiAccoun
 - [ ] Migration advice: general information only, from official sources (Home Affairs, legislation). Every visa post/reel ends with: "General information only, not migration advice. Talk to a registered migration agent (MARA) for your situation." Never tell a specific person what to apply for (immigration assistance needs MARA registration). Same caution for tax/legal topics.
 - [ ] Australian Consumer Law: no false or misleading claims; community listings carry "Listings are posted by members. Check details yourself; the page doesn't verify or endorse them." Remove clear scams. No price/job claims we can't back.
 - [ ] eSafety + Meta Community Standards: no hate, harassment, graphic violence, misinformation or dangerous content; sensitive news (deaths, disasters) written respectfully without graphic detail.
+- [ ] AI disclosure: any AI-generated voice or realistic synthetic media is labelled in the caption (and Meta's "AI info" label if prompted).
 - [ ] Sponsored/paid collabs: disclose clearly (#ad / "Paid partnership" / Meta branded content tool). Binod must tell me if any post is paid or gifted.
 - [ ] Gambling, alcohol, health claims: avoid promoting; no medical/financial advice. Horoscope always marked "मनोरञ्जनका लागि मात्र" (for entertainment only).
 

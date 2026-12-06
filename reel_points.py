@@ -3,6 +3,8 @@
 # Makes a 30-45s 1080x1920 animated explainer reel from original graphics, silent track.
 from PIL import Image, ImageDraw, ImageFont
 import sys, json, subprocess, tempfile
+sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
+import voice
 FB="/usr/share/fonts/truetype/freefont/FreeSansBold.ttf"; FR="/usr/share/fonts/truetype/freefont/FreeSans.ttf"
 out,src=sys.argv[1:3]; S=json.load(open(src))
 W,H=1080,1920; RED=(200,16,46); BLUE=(0,56,147); CREAM=(250,246,238); DARK=(20,28,48)
@@ -33,13 +35,25 @@ for i,pt in enumerate(S["points"],1):
     d.text(((W-d.textlength(s,font=n))/2,440),s,font=n,fill="white")
     block(d,760,pt,72,FB,DARK); p=f"{tmp}/s{i}.png"; im.save(p); slides.append(p)
 im,d=base(); block(d,760,S["cta"],80,FB,DARK); block(d,1100,"Follow NepaleseInPerth",56,FB,RED); p=f"{tmp}/sz.png"; im.save(p); slides.append(p)
-dur=[4]+[6]*len(S["points"])+[4]; fade=0.5
+fade=0.5
+NARR=[S["title"]]+[f'{k}. '+pt for k,pt in enumerate(S['points'],1)]+[S["cta"]]
+VOICED="--no-voice" not in sys.argv
+dur=[]; wavs=[]
+for k,t in enumerate(NARR):
+    if VOICED:
+        w=f"{tmp}/n{k:02d}.wav"; d0=voice.tts(t,w); wavs.append(w); dur.append(max(3.0,d0+1.0))
+    else: dur.append(3.5 if k in (0,len(NARR)-1) else 5.0)
+offs=[0.0]
+for k in range(1,len(dur)): offs.append(offs[-1]+dur[k-1]-fade)
+total=offs[-1]+dur[-1]
+aud=f"{tmp}/audio.m4a"
+voice.build_audio(total,[(offs[k]+0.3,w) for k,w in enumerate(wavs)],aud,music=True)
 args=["ffmpeg","-y","-loglevel","error"]
-for s,t in zip(slides,dur): args+=["-loop","1","-t",str(t),"-i",s]
-args+=["-f","lavfi","-t",str(sum(dur)-fade*(len(dur)-1)),"-i","anullsrc=r=44100:cl=stereo"]
-fc=""; prev="[0:v]"; off=0
+for s_,t in zip(slides,dur): args+=["-loop","1","-t",f"{t:.2f}","-i",s_]
+args+=["-i",aud]
+fc=""; prev="[0:v]"
 for k in range(1,len(slides)):
-    off+=dur[k-1]-fade; lab=f"[v{k}]"; fc+=f"{prev}[{k}:v]xfade=transition=slideleft:duration={fade}:offset={off:.2f}{lab};"; prev=lab
+    lab=f"[v{k}]"; fc+=f"{prev}[{k}:v]xfade=transition=slideleft:duration={fade}:offset={offs[k]:.2f}{lab};"; prev=lab
 fc+=f"{prev}format=yuv420p[vout]"
 args+=["-filter_complex",fc,"-map","[vout]","-map",f"{len(slides)}:a","-r","30","-c:v","libx264","-preset","veryfast","-crf","23","-c:a","aac","-shortest","-movflags","+faststart",out]
 subprocess.run(args,check=True)
