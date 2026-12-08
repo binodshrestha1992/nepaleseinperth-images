@@ -7,7 +7,7 @@ Repo for images/videos: binodshrestha1992/nepaleseinperth-images (public). Raw U
 ## What works (engagement analysis, Dec 2026)
 Link-style English news posts reach ~28 people with 0 reactions. The one video reached 1,718. Nepali-language news, room/job listings and community questions do best.
 
-## Daily plan: 6 posts a day
+## Daily plan: 6 core posts + up to 9 extras (target ~15 a day, Binod 8 Dec: "Just queue and post whenever it is ready")
 | Time (Perth) | Post |
 |---|---|
 | 6:30 AM | Nepali rashifal image (horo.py). Short Nepali caption. |
@@ -16,6 +16,8 @@ Link-style English news posts reach ~28 people with 0 reactions. The one video r
 | 7:00 PM | Community post (see weekly rota) |
 | 8:00 PM | News #3 (or a reel on reel days) |
 | 9:00 PM | Community question that invites comments (Nepali/mixed) |
+
+Extras (up to 9 a day): extra news/info posts in Nepali/mixed captions with make.py cards, placed in the gaps between the core slots (e.g. 7:30, 9:00, 10:30, 11:15, 14:00, 15:30, 17:00, 18:15, 21:45), at least 45 min apart, between 6:30 AM and 10 PM. Same compliance checklist, same writing rules. Prefer relevant variety: Nepal news, Nepal cricket, Australian visa/work/rights, Perth/WA, diaspora pride, events. Skip stale items (older than about a week) and don't pad with weak content: fewer good posts beat 15 weak ones. Mark extras "EXTRA" in the batch table.
 
 Weekly community rota at 7 PM: Mon = Perth Community Board (rooms/jobs/buy-sell, "comment your listing"); Tue = newcomer tips thread; Wed = shout-out to a community business/club; Thu = recipe/food question; Fri = "This weekend in Perth": local Nepali events (associations, restaurants, Nepalese United FC, cricket clubs, temples), researched by web search; Sat = photo share ("share your Nepal photo"); Sun = SUNDAY VISA Q&A (recurring hook): invite visa/work questions in comments; next Sunday answer the common ones with general info from official sources + "talk to a registered migration agent" (never personal migration advice).
 
@@ -52,10 +54,17 @@ Ready: Tue 8 Dec reel: reels/2026-12-08-visa-eoi.mp4 (SkillSelect → ImmiAccoun
 
 ## Evening run (~6:47 PM Perth) — prepares TOMORROW
 1. Research fresh news (Nepal, Australian visa/work, Perth/WA, Nepali diaspora). Avoid repeating earlier batches.
-2. Write the day's 6 posts per the plan + rashifal (rashifal/DATE.json, 12 lines मेष..मीन, render horo.py DATE/horoscope.png).
+2. Write the day's 6 core posts + up to 9 extras per the plan + rashifal (rashifal/DATE.json, 12 lines मेष..मीन, render horo.py DATE/horoscope.png).
 3. Make graphics: make.py DATE/ cards.json "D Mon YYYY" (cards = [CATEGORY, headline, subline, nepal|aus|world]); reels on reel days. Push.
 4. Save /mnt/project-files/posts/DATE-batch.md (times, captions, image paths, source URLs).
 5. Count pending scheduled posts first (list_posts status=scheduled). Schedule as many of tomorrow's posts as fit under 10, in time order. Anything left goes in the midday run.
+## Top-up runs (9:13 AM, 3:13 PM, 5:13 PM, 10:13 PM Perth; scheduled task "NepaleseInPerth Buffer top-up")
+Buffer free plan holds only 10 pending posts, so slots are refilled as posts go out.
+a. list_posts status=scheduled and count pending.
+b. Fill free slots up to 10 with the next ready, not-yet-scheduled posts from today's batch (future times only), then tomorrow's batch, in time order. Keep the batch's planned time when it is still in the future and fits the 45-min spacing; otherwise skip a today post whose time has passed unless it's still relevant, and move it to the next free gap.
+c. Don't write new content in a top-up run; if nothing is ready, do nothing. Mark scheduled rows "(scheduled)" in the batch file.
+d. Post in the thread only if something fails.
+
 ## Midday run (~12:13 PM Perth) — finishes TODAY
 6. Check today's posts published OK; schedule any of today's batch not yet scheduled (future times only). Keep pending <= 10.
 7. Post in the thread only if something fails.
