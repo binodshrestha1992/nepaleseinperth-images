@@ -52,6 +52,14 @@ Ready: Tue 8 Dec reel: reels/2026-12-08-visa-eoi.mp4 (SkillSelect → ImmiAccoun
 - Images: ONLY original graphics (make.py / horo.py) or reels. No stock or news photos.
 - Time-sensitive items (power cuts, "today" events) at 12:00.
 
+## Weekly engagement report (every MONDAY, at the start of the Monday evening run; Binod agreed 8 Dec)
+1. Pull the last 7 days of Buffer metrics (list_posts status=sent, includeMetrics=true, dueAt last 7 days; plus get_aggregated_post_metrics) for reach/impressions, reactions, comments and shares.
+2. Write /mnt/project-files/posts/reports/YYYY-MM-DD-engagement.md: totals vs last week, top 5 posts, worst 5, and results by topic (visa/student, work rights, Perth/WA, Nepal news, cricket, community questions, rashifal, reels) and by time slot.
+3. Adjust the content mix for the coming week: more of the topics/slots that reach the most people, fewer of the weakest. Write the change into this file under "Current mix notes" below.
+4. Post a short summary (under 80 words) in the thread with the report attached.
+
+Current mix notes (8 Dec baseline): ~30 posts, 5–60 reach each, 0 reactions. Visa/student news and community questions reach most, so lean that way for extras.
+
 ## Evening run (~6:47 PM Perth) — prepares TOMORROW
 1. Research fresh news (Nepal, Australian visa/work, Perth/WA, Nepali diaspora). Avoid repeating earlier batches.
 2. Write the day's 6 core posts + up to 9 extras per the plan + rashifal (rashifal/DATE.json, 12 lines मेष..मीन, render horo.py DATE/horoscope.png).
