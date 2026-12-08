@@ -14,7 +14,7 @@ Link-style English news posts reach ~28 people with 0 reactions. The one video r
 | 12:00 PM | News #1: Nepali or mixed Nepali/English |
 | 12:45 PM | News #2 or "what this means for you" explainer (visa/work), mixed Nepali/English |
 | 7:00 PM | Community post (see weekly rota) |
-| 8:00 PM | News #3 (or a reel on reel days) |
+| 8:00 PM | REEL (every day, see rota) |
 | 9:00 PM | Community question that invites comments (Nepali/mixed) |
 
 Extras (up to 9 a day): extra news/info posts in Nepali/mixed captions with make.py cards, placed in the gaps between the core slots (e.g. 7:30, 9:00, 10:30, 11:15, 14:00, 15:30, 17:00, 18:15, 21:45), at least 45 min apart, between 6:30 AM and 10 PM. Same compliance checklist, same writing rules. Prefer relevant variety: Nepal news, Nepal cricket, Australian visa/work/rights, Perth/WA, diaspora pride, events. Skip stale items (older than about a week) and don't pad with weak content: fewer good posts beat 15 weak ones. Mark extras "EXTRA" in the batch table.
@@ -25,10 +25,14 @@ Competitor lesson (Dec 2026): Perth Nepal (13K followers) grows on casual real-p
 
 Collab/tagging: Buffer's free API can't send Facebook collab invites or reliably tag pages. Write the organisation's name in the caption (e.g. "Nepalese United FC") and list in the batch file which pages to tag/collab; Binod adds the tag or collab invite on Facebook after it posts (or ask him for page IDs to use annotations).
 
-Reels: 3 a week at 8 PM, 30–60 s, 1080x1920, Facebook type "reel":
-- Tue = explainer reel ("what this visa/work change means for you", reel_points.py)
-- Thu = PERTH LIFE reel from Binod's own phone footage (he uploads clips; edit with ffmpeg: trim to 30–60 s, vertical crop, Nepali/English captions burned in, push to reels/). If no footage arrived, ask him in the thread once and use a rashifal reel instead. Shot ideas: momo/thali at a Nepali restaurant, Kings Park/beach sunset with Nepali friends, a cricket/futsal game, a Nepali grocery haul, a community event, "a day in my life working in Perth".
-- Sat = "THIS WEEK IN PERTH" reel (recurring hook): 4–6 slides of the week's Nepali-community events/news in Perth (reel_points.py with tag "THIS WEEK IN PERTH").
+Reels: ONE EVERY DAY at 8 PM (Binod 8 Dec: reels bring more followers), 30–60 s, 1080x1920, Facebook type "reel". The 8 PM news post moves into an extra slot. Daily reel rota:
+- Mon = rashifal reel for the day (reel_rashifal.py, voiced; caption marks मनोरञ्जनका लागि मात्र)
+- Tue = explainer reel ("what this visa/work change means for you", reel_points.py; MARA line on visa topics)
+- Wed = "आजका मुख्य खबर" news roundup reel: 4–5 of the day's top Nepal/Australia items (reel_points.py, tag "NEWS ROUNDUP")
+- Thu = PERTH LIFE reel from Binod's own phone footage (he uploads clips; edit with ffmpeg: trim to 30–60 s, vertical crop, Nepali/English captions burned in, push to reels/). If no footage arrived, ask him in the thread once and use a rashifal or explainer reel instead. Shot ideas: momo/thali at a Nepali restaurant, Kings Park/beach sunset with Nepali friends, a cricket/futsal game, a Nepali grocery haul, a community event, "a day in my life working in Perth". Consent from anyone clearly shown.
+- Fri = "THIS WEEKEND IN PERTH" events reel (reel_points.py), matching the 7 PM events post
+- Sat = "THIS WEEK IN PERTH" reel (recurring hook): 4–6 slides of the week's Nepali-community news/events in Perth
+- Sun = SUNDAY VISA Q&A reel: general answers to common questions from official sources + MARA line (reel_points.py)
 - reel_rashifal.py OUT.mp4 "<Nepali date>" rashifal/DATE.json (rashifal reel)
 - reel_points.py OUT.mp4 spec.json ("what this visa change means for you" etc., 3–6 points)
 Reels now include a Nepali AI voiceover (voice.py: Piper TTS, voice ne-google-medium from OpenSLR 43, CC BY-SA 4.0) and an ORIGINAL generated music pad; add `--no-voice` to skip. Every reel caption must include: "🔊 AI-generated Nepali voice (Piper TTS / OpenSLR, CC BY-SA 4.0)". If Binod sends his own voice recording, use it instead of TTS (sync per slide) and drop that line. Save to reels/DATE-name.mp4, push, then schedule with assets [{video:{url, metadata:{title}}}].
