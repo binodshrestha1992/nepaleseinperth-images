@@ -137,7 +137,7 @@ def scene_cta(sc,t,d):
 scenes=S["scenes"]; segs=[]; dur=[]
 for k,sc in enumerate(scenes):
     if VOICED:
-        w=f"{tmp}/n{k:02d}.wav"; d0=voice.tts(sc["say"],w); segs.append(w); dur.append(max(3.5,d0+1.2))
+        w=f"{tmp}/n{k:02d}.wav"; d0=voice.tts(sc.get("say_en",sc["say"]) if voice.LANG=="en" else sc["say"],w); segs.append(w); dur.append(max(3.5,d0+1.2))
     else: dur.append(4.5)
 TR=0.4; starts=[0.0]
 for k in range(1,len(dur)): starts.append(starts[-1]+dur[k-1])

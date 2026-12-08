@@ -1,14 +1,24 @@
 # Shared audio helpers for reels: Nepali TTS (Piper, voice "ne-google-medium", dataset OpenSLR 43, CC BY-SA 4.0)
 # and an ORIGINAL generated music bed (sine-tone pad made with ffmpeg; no third-party music).
 import subprocess, os, json
-VOICE=os.environ.get("NIP_VOICE","/tmp/voices/med/ne-google-medium.onnx")
-def ensure_voice():
-    if os.path.exists(VOICE): return
-    d=os.path.dirname(VOICE); os.makedirs(d,exist_ok=True)
-    subprocess.run(f"curl -sfL https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-ne-google-medium.tar.gz | tar -xz -C {d}",shell=True,check=True)
-def tts(text,out,speaker=0):
-    ensure_voice()
-    subprocess.run(["python3","-m","piper","-m",VOICE,"-s",str(speaker),"--length-scale","1.05","-f",out],input=text.encode(),check=True,capture_output=True)
+# DEFAULT LANGUAGE IS ENGLISH (Binod 9 Dec: Nepali TTS "sounds weird"; wants English, natural flow).
+# English voice: Piper "en-us-libritts-high", dataset LibriTTS (OpenSLR 60), CC BY 4.0. Speaker via NIP_EN_SPEAKER.
+LANG=os.environ.get("NIP_LANG","en")
+VOICES={"ne":("/tmp/voices/med/ne-google-medium.onnx","ne-google-medium"),
+        "en":("/tmp/voices/en/libritts/en-us-libritts-high.onnx","en-us-libritts-high")}
+VOICE=VOICES[LANG][0]
+DISCLOSURE={"en":"🔊 AI-generated voice (Piper TTS / LibriTTS, CC BY 4.0)",
+            "ne":"🔊 AI-generated Nepali voice (Piper TTS / OpenSLR, CC BY-SA 4.0)"}[LANG]
+def ensure_voice(lang=None):
+    path,name=VOICES[lang or LANG]
+    if os.path.exists(path): return
+    d=os.path.dirname(path); os.makedirs(d,exist_ok=True)
+    subprocess.run(f"curl -sfL https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-{name}.tar.gz | tar -xz -C {d}",shell=True,check=True)
+def tts(text,out,speaker=None,lang=None):
+    lang=lang or LANG; ensure_voice(lang); path=VOICES[lang][0]
+    if speaker is None: speaker=int(os.environ.get("NIP_EN_SPEAKER","0")) if lang=="en" else 0
+    ls="1.0" if lang=="en" else "1.05"
+    subprocess.run(["python3","-m","piper","-m",path,"-s",str(speaker),"--length-scale",ls,"--sentence-silence","0.25","-f",out],input=text.encode(),check=True,capture_output=True)
     return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",out]).decode())
 def build_audio(total,segments,out,music=True):
     """segments: list of (start_seconds, wav_path). Mix narration over a soft original pad."""
