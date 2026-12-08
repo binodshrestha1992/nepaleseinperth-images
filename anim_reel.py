@@ -63,7 +63,7 @@ def scene_title(sc,t,d):
         y+=int(104*1.25)
     p=ease((t-0.6-0.12*k)/0.5); d.rectangle([W/2-160*p,y+30,W/2+160*p,y+42],fill=GOLD)
 def scene_counter(sc,t,d):
-    p=ease(t/1.8); v=sc["value"]*p; s=f'{sc.get("prefix","")}{v:.{sc.get("decimals",0)}f}'
+    p=ease(t/1.8); v=sc["value"]*p; s=f'{sc.get("prefix","")}{v:,.{sc.get("decimals",0)}f}'
     fN=F(FB,190); d.text(((W-d.textlength(s,font=fN))/2,600),s,font=fN,fill=GOLD)
     fs=F(FB,80); q=ease((t-0.4)/0.5); suf=sc.get("suffix","").strip()
     d.text(((W-d.textlength(suf,font=fs))/2,830+30*(1-q)),suf,font=fs,fill=WHITE+(int(255*q),))
