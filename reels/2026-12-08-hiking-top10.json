@@ -1,0 +1,9 @@
+{"scenes":[
+{"type":"title","tag":"NEPAL HIKING","title":"पदयात्रा मन पराउनेका लागि नेपालका १० ठाउँ","say":"पदयात्रा मन पराउनुहुन्छ? नेपालका दस उत्कृष्ट ट्रेकिङ गन्तव्य हेरौं।"},
+{"type":"rank","items":[{"n":"1","name":"Everest Base Camp","sub":"Khumbu · 5,364 m · about 12–14 days"},{"n":"2","name":"Annapurna Circuit","sub":"Thorong La 5,416 m · about 12–18 days"}],"say":"एक, सगरमाथा बेस क्याम्प। दुई, अन्नपूर्ण सर्किट।"},
+{"type":"rank","items":[{"n":"3","name":"Annapurna Base Camp","sub":"4,130 m · about 7–10 days"},{"n":"4","name":"Poon Hill (Ghorepani)","sub":"3,210 m · about 4–5 days, good for beginners"}],"say":"तीन, अन्नपूर्ण बेस क्याम्प। चार, घोरेपानी पुनहिल, सुरुवात गर्नेहरूका लागि राम्रो।"},
+{"type":"rank","items":[{"n":"5","name":"Langtang Valley","sub":"Kyanjin Ri 4,773 m · about 7–10 days"},{"n":"6","name":"Manaslu Circuit","sub":"Larkya La 5,106 m · about 14–16 days"}],"say":"पाँच, लाङटाङ उपत्यका। छ, मनास्लु सर्किट।"},
+{"type":"rank","items":[{"n":"7","name":"Upper Mustang","sub":"Lo Manthang 3,840 m · special permit needed"},{"n":"8","name":"Gokyo Lakes","sub":"Gokyo Ri 5,357 m · about 10–14 days"}],"say":"सात, माथिल्लो मुस्ताङ। आठ, गोक्यो ताल।"},
+{"type":"rank","items":[{"n":"9","name":"Kanchenjunga Base Camp","sub":"5,143 m · remote, about 3 weeks"},{"n":"10","name":"Mardi Himal","sub":"about 4,500 m · about 5–7 days"}],"say":"नौ, कञ्चनजङ्घा बेस क्याम्प। दस, मर्दी हिमाल।"},
+{"type":"checklist","title":"जानुअघि","items":["Permit र guide नियम जाँच्नुहोस्","Altitude sickness बाट बच्न बिस्तारै चढ्नुहोस्","Travel insurance मा trekking cover हेर्नुहोस्"],"say":"जानुअघि अनुमतिपत्र र गाइडसम्बन्धी नियम जाँच्नुहोस्, उचाइ बिस्तारै चढ्नुहोस्, र ट्राभल इन्स्योरेन्समा ट्रेकिङ कभर छ कि हेर्नुहोस्।"},
+{"type":"cta","text":"तपाईंको मनपर्ने ट्रेक कुन हो?","note":"Heights and days are approximate. Check current permit rules before you go.","say":"तपाईंको मनपर्ने ट्रेक कुन हो? कमेन्टमा भन्नुहोस् र साथीलाई ट्याग गर्नुहोस्।"}]}

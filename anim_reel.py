@@ -103,6 +103,25 @@ def scene_checklist(sc,t,d,dur):
         ly=y+105-len(wrap(d,it,fi,720))*35
         for l in wrap(d,it,fi,720): d.text((x0+190,ly),l,font=fi,fill=WHITE); ly+=70
         y+=250
+def mountain_icon(d,x,y,s,a):
+    d.polygon([(x,y+s),(x+s*0.35,y+s*0.25),(x+s*0.55,y+s*0.55),(x+s*0.72,y+s*0.1),(x+s,y+s)],fill=(210,222,236,a))
+    d.polygon([(x+s*0.72,y+s*0.1),(x+s*0.62,y+s*0.3),(x+s*0.72,y+s*0.26),(x+s*0.82,y+s*0.3)],fill=(255,255,255,a))
+def scene_rank(sc,t,d):
+    # {"type":"rank","items":[{"n":"1","name":"..","sub":".."},...]}  1-2 items per scene
+    for i,it in enumerate(sc["items"]):
+        st=0.2+1.0*i; q=ease((t-st)/0.5)
+        if q<=0: continue
+        y=430+i*620; x0=-1000+(1060)*q
+        d.rounded_rectangle([x0,y,x0+960,y+540],radius=44,fill=(255,255,255,int(30*q)))
+        n=back((t-st-0.2)/0.5)
+        if n>0:
+            fN=F(FB,max(10,int(150*n))); d.ellipse([x0+50,y+50,x0+250,y+250],fill=RED)
+            d.text((x0+150-d.textlength(it["n"],font=fN)/2,y+150-fN.size*0.62),it["n"],font=fN,fill=WHITE)
+        mountain_icon(d,x0+700,y+40,210,int(200*q))
+        fn=F(FB,72); ly=y+290
+        for l in wrap(d,it["name"],fn,860): d.text((x0+60,ly),l,font=fn,fill=GOLD); ly+=86
+        fs=F(FB,46)
+        for l in wrap(d,it["sub"],fs,860): d.text((x0+60,ly+6),l,font=fs,fill=WHITE); ly+=58
 def scene_cta(sc,t,d):
     fT=F(FB,92); p=ease(t/0.6); y=560+60*(1-p)
     for l in wrap(d,sc["text"],fT,920): d.text(((W-d.textlength(l,font=fT))/2,y),l,font=fT,fill=WHITE+(int(255*p),)); y+=118
@@ -130,7 +149,7 @@ N=int(total*FPS)
 for fi in range(N):
     T=fi/FPS; k=max(i for i in range(len(starts)) if starts[i]<=T); sc=scenes[k]; t=T-starts[k]
     im=background(T); L,d=layer()
-    {"title":scene_title,"counter":scene_counter,"donut":scene_donut,"cta":scene_cta}.get(sc["type"],lambda s,t,d:None)(sc,t,d)
+    {"title":scene_title,"counter":scene_counter,"donut":scene_donut,"cta":scene_cta,"rank":scene_rank}.get(sc["type"],lambda s,t,d:None)(sc,t,d)
     if sc["type"]=="checklist": scene_checklist(sc,t,d,dur[k])
     a=min(clamp(t/TR),clamp((dur[k]-t)/TR)) if k not in (0,) else min(1,clamp((dur[k]-t)/TR))
     if a<1: L.putalpha(L.getchannel("A").point(lambda v:int(v*a)))
