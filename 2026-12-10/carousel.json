@@ -1,0 +1,11 @@
+[{"id":"02","cat":"TOURISM","theme":"nepal","source":"Nepal News","slides":[
+ {"title":"Her plans","points":["First woman CEO of the Nepal Tourism Board","Raise average daily tourist spending from $33 to $45-50","Wellness tourism push in 2027","\"Visit Nepal Year\" campaign in 2028"]}]},
+{"id":"04","cat":"AUSTRALIA VISA","theme":"aus","source":"Migration Amendment Regulations 2026 (F2026L01607), Nation Thailand, Australia Migrate","slides":[
+ {"title":"What changed","points":["From 28 Nov 2026, an extra A$1,500 applies to some visa applications lodged in Australia","9 onshore visa types, incl. Student (500), Temporary Graduate (485), partner, child, parent and carer visas","Aim: reduce overstays and net migration"]},
+ {"title":"Not affected","points":["Employer visas 482 and 186","Skilled visas 189 and 190","Some exemptions apply: check Home Affairs","General information only, not migration advice. Talk to a registered migration agent (MARA)"]}]},
+{"id":"05","cat":"WA JOBS","theme":"aus","source":"ABC News","slides":[
+ {"title":"Kemerton closure","points":["Albemarle will permanently close its lithium refinery near Bunbury","Up to 275 local jobs to go over time","Analyst: power, labour and logistics problems drove the decision"]},
+ {"title":"Meanwhile in Collie","points":["Named WA's second State Development Area","Over $700 million invested there since 2017","Aim: unlock industrial land and jobs as Collie moves away from coal"]}]},
+{"id":"06","cat":"BEACH SAFETY","theme":"aus","source":"Surf Life Saving Australia guidance, ABC News","slides":[
+ {"title":"Stay safe this summer","points":["Swim at patrolled beaches, between the red and yellow flags","Never swim alone, and watch kids closely","Check conditions before you go in"]},
+ {"title":"Caught in a rip?","points":["Stay calm and float","Raise an arm and call for help","Emergency: call 000"]}]}]
