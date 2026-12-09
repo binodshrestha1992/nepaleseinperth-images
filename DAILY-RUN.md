@@ -43,6 +43,16 @@ Ready: Tue 8 Dec reel: reels/2026-12-08-visa-eoi.mp4 (SkillSelect → ImmiAccoun
 - CAROUSELS: every news/info image post is a multi-image post (swipe): cover from make.py (post-NN.png) + 2 detail slides + a "Follow + Share" end slide from carousel.py (python3 carousel.py DATE/ DATE/carousel.json "D Mon YYYY" -> post-NN-2..4.png). Pass all 4 images as assets in time order, each with alt text. Add "👉 स्वाइप गर्नुहोस्" in the caption. Detail slides use only facts from the named source. Rashifal and community question posts stay single images. "Photos" = our own original graphics/illustrations only; never stock/news photos. If Binod sends his own photos (consent from anyone shown), they can be added as slides.
 - REEL VOICE IS ENGLISH: voice.py default NIP_LANG=en (Piper en-us-libritts-high, LibriTTS / OpenSLR 60, CC BY 4.0). Write narration as natural spoken English in "say_en" (short sentences, numbers in words when long, contractions OK); on-screen text in English for reels. Caption disclosure line becomes: "🔊 AI-generated voice (Piper TTS / LibriTTS, CC BY 4.0)". Captions stay Nepali/mixed. For a rashifal reel, write English narration of the 12 lines.
 
+## TikTok (Binod 9 Dec: "post on both, and don't forget to add hashtags")
+TikTok channel: nepaleseinperth, Buffer channel 6b18affb5ead0a865d64bd7e. Buffer limit of 10 pending posts is PER CHANNEL (checked 9 Dec), so TikTok has its own 10.
+- Every day: the 8 PM reel also goes to TikTok at 8 PM (same mp4), metadata {"tiktok":{"isAiGenerated":true}} (AI voice), caption shorter, English-first with a little Nepali, AI-voice disclosure and MARA line where relevant.
+- Plus up to 2 TikTok photo posts a day from the best carousels (visa/work/Perth topics), same 4 images, e.g. 12:00 and 6 PM. Evergreen reels (e.g. trekking, explainers) can be reposted to TikTok on quiet days. Only English-voice reels go to TikTok.
+- Top-up runs fill BOTH channels (count pending per channel).
+
+## Hashtags (every post, both channels)
+- Facebook: 3–5 relevant hashtags at the end (topic + place + #NepaleseInPerth), e.g. #AustraliaVisa #Perth #NepaleseInPerth.
+- TikTok: 8–12 hashtags: topic tags + #NepaleseInPerth #Perth #PerthNepali #Nepal #NepaliTikTok (+ #PerthTikTok when Perth-related). No misleading or unrelated trending tags.
+
 ## Australian compliance checklist (Binod's standing rule: apply to EVERY post, reel and image, every run)
 - [ ] Copyright: only my own original graphics/text, Binod's own footage, or properly licensed material. No reposted videos, news photos, screenshots of articles, or copyrighted music (reels use silent or royalty-free/licensed audio only). Summarise news in own words; never copy article text.
 - [ ] Defamation: report facts as reported by named sources; no accusations, insults or speculation about identifiable people or businesses; criminal matters only as charged/convicted per the source, with "alleged" where applicable.
