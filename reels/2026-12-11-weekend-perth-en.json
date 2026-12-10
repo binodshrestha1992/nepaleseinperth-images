@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"THIS WEEKEND IN PERTH","title":"A free Christmas concert in the park","say":"-","say_en":"Looking for something free to do in Perth this weekend? Here's one for the whole family."},
+{"type":"checklist","title":"Santa's Symphony","items":["Saturday 12 December","Burswood Park","Food trucks and family fun from 4pm","Live music from 5:45pm"],"say":"-","say_en":"Santa's Symphony in the Park is on this Saturday at Burswood Park. Food trucks and family fun start at four, and the live music starts at a quarter to six."},
+{"type":"counter","prefix":"$","value":0,"decimals":0,"suffix":" tickets","label":"Free event, no tickets required","say":"-","say_en":"And the best part? It's free, and you don't need a ticket."},
+{"type":"checklist","title":"Weekend tips","items":["Bring water, a hat and sunscreen","Beach? Swim between the flags","Share your community event with us"],"say":"-","say_en":"If it's hot, bring water, a hat and sunscreen. Heading to the beach? Swim between the red and yellow flags."},
+{"type":"cta","text":"Tag who you're going with","note":"Source: WASO. Not a paid post. Original graphics.","say":"-","say_en":"Tag the friends you're going with, and tell us about any Nepali community events this weekend."}]}

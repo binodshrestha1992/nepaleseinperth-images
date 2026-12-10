@@ -1,0 +1,7 @@
+{"scenes":[
+{"type":"title","tag":"NEPAL CRICKET","title":"Nepal crush UAE by 64 runs","say":"-","say_en":"What a win for Nepal! They beat the UAE by sixty-four runs in Kirtipur."},
+{"type":"counter","prefix":"","value":141,"decimals":0,"suffix":" all out","label":"Nepal's total in 39.2 overs","say":"-","say_en":"Nepal batted first and were all out for a hundred and forty-one. Not a huge total, but the bowlers had a plan."},
+{"type":"counter","prefix":"","value":77,"decimals":0,"suffix":" all out","label":"UAE bowled out in 25.3 overs","say":"-","say_en":"Then the bowlers took over. The UAE were bowled out for just seventy-seven."},
+{"type":"checklist","title":"Star bowlers","items":["Lalit Rajbanshi 4/24 (Player of the Match)","Abhishek Gautam 3/18","Sandeep Lamichhane 2/19"],"say":"-","say_en":"Lalit Rajbanshi took four for twenty-four and was player of the match. Abhishek Gautam took three, and Sandeep Lamichhane took two."},
+{"type":"donut","pct":67,"big":"2 / 3","label":"Wins so far. Nepal now 2nd of 8","say":"-","say_en":"That's two wins from three games, and Nepal move up to second in the eight-team play-off."},
+{"type":"cta","text":"Who's your star? Comment below","note":"Source: The Kathmandu Post. Original graphics, no match footage.","say":"-","say_en":"Who was your star of the match? Tell us in the comments, and follow for more."}]}
