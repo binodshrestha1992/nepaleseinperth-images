@@ -7,14 +7,24 @@ Repo for images/videos: binodshrestha1992/nepaleseinperth-images (public). Raw U
 ## What works (engagement analysis, Dec 2026)
 Link-style English news posts reach ~28 people with 0 reactions. The one video reached 1,718. Nepali-language news, room/job listings and community questions do best.
 
+## REEL MIX (Binod approved 10 Dec: 3–4 reels a day, image posts for the rest) — overrides "one reel a day" below
+- Each day: 3–4 reels for the day's BIGGEST stories, the rest of the ~15 are image/carousel posts (quick news, visa updates, community posts, rashifal image).
+- Reel slots (Perth): 12:00 PM (top story of the day), 5:00 PM (second big story or explainer), 8:00 PM (rota reel below), optional 9:45 PM 4th reel (evergreen/Perth life/trekking-style) when there is a strong story. Image posts fill the other slots, 45 min apart.
+- Pick reel topics by impact: visa/work-rule changes, big Nepal news, Perth community events, cricket wins. Short news, listings and questions stay as image posts (more shares/saves).
+- Every reel goes to BOTH Facebook (type reel) and TikTok at the same time, same mp4, metadata {"tiktok":{"isAiGenerated":true}}, English voice (anim_reel.py, say_en), AI-voice disclosure, hashtags (FB 3–5, TikTok 8–12), MARA line on visa topics.
+- TikTok per day: the 3–4 reels + up to 1–2 photo carousels. Keep each channel's pending queue ≤ 10 (free plan); reels take priority in top-ups.
+- Mark reels "REEL" in the batch table with times for FB and TikTok rows.
+
 ## Daily plan: 6 core posts + up to 9 extras (target ~15 a day, Binod 8 Dec: "Just queue and post whenever it is ready")
 | Time (Perth) | Post |
 |---|---|
 | 6:30 AM | Nepali rashifal image (horo.py). Short Nepali caption. |
-| 12:00 PM | News #1: Nepali or mixed Nepali/English |
+| 12:00 PM | REEL #1: top story of the day (FB + TikTok) |
 | 12:45 PM | News #2 or "what this means for you" explainer (visa/work), mixed Nepali/English |
 | 7:00 PM | Community post (see weekly rota) |
-| 8:00 PM | REEL (every day, see rota) |
+| 5:00 PM | REEL #2: second big story / explainer (FB + TikTok) |
+| 8:00 PM | REEL #3 (every day, see rota) (FB + TikTok) |
+| 9:45 PM | optional REEL #4 when a strong story exists |
 | 9:00 PM | Community question that invites comments (Nepali/mixed) |
 
 Extras (up to 9 a day): extra news/info posts in Nepali/mixed captions with make.py cards, placed in the gaps between the core slots (e.g. 7:30, 9:00, 10:30, 11:15, 14:00, 15:30, 17:00, 18:15, 21:45), at least 45 min apart, between 6:30 AM and 10 PM. Same compliance checklist, same writing rules. Prefer relevant variety: Nepal news, Nepal cricket, Australian visa/work/rights, Perth/WA, diaspora pride, events. Skip stale items (older than about a week) and don't pad with weak content: fewer good posts beat 15 weak ones. Mark extras "EXTRA" in the batch table.
