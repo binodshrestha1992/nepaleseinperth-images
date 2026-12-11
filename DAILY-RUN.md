@@ -7,6 +7,15 @@ Repo for images/videos: binodshrestha1992/nepaleseinperth-images (public). Raw U
 ## What works (engagement analysis, Dec 2026)
 Link-style English news posts reach ~28 people with 0 reactions. The one video reached 1,718. Nepali-language news, room/job listings and community questions do best.
 
+## NO REPEATED NEWS (Binod 11 Dec: "why are you posting same news again, please check your past news and post after confirming")
+Before writing ANY batch (evening run) and before any extra post:
+1. Read STORIES-COVERED.md and the last 7 days of *-batch.md.
+2. For every candidate story, ask: is this the SAME EVENT as one already posted, even from a different source, outlet, angle or headline? If yes, DROP it. Only post a follow-up when there is a genuinely new development (a decision, result, new figures, rule change) and say so in the caption ("Update:" / "अपडेट:").
+3. Don't re-post the same story in another format on a later day (e.g. image one day, reel the next). The same story as image + reel on the SAME day is fine.
+4. Same-day news recap reels may only recap stories posted that day.
+5. After writing the batch, add each new story to STORIES-COVERED.md (date, event, follow-up rule).
+If there aren't enough new stories, post fewer: never pad with repeats.
+
 ## REEL MIX (Binod approved 10 Dec: 3–4 reels a day, image posts for the rest) — overrides "one reel a day" below
 - Each day: 3–4 reels for the day's BIGGEST stories, the rest of the ~15 are image/carousel posts (quick news, visa updates, community posts, rashifal image).
 - Reel slots (Perth): 12:00 PM (top story of the day), 5:00 PM (second big story or explainer), 8:00 PM (rota reel below), optional 9:45 PM 4th reel (evergreen/Perth life/trekking-style) when there is a strong story. Image posts fill the other slots, 45 min apart.
@@ -90,10 +99,10 @@ TikTok channel: nepaleseinperth, Buffer channel 6b18affb5ead0a865d64bd7e. Buffer
 Current mix notes (8 Dec baseline): ~30 posts, 5–60 reach each, 0 reactions. Visa/student news and community questions reach most, so lean that way for extras.
 
 ## Evening run (~6:47 PM Perth) — prepares TOMORROW
-1. Research fresh news (Nepal, Australian visa/work, Perth/WA, Nepali diaspora). Avoid repeating earlier batches.
+1. Research fresh news (Nepal, Australian visa/work, Perth/WA, Nepali diaspora). Then run the NO REPEATED NEWS check against STORIES-COVERED.md + last 7 batches and drop repeats.
 2. Write the day's 6 core posts + up to 9 extras per the plan + rashifal (rashifal/DATE.json, 12 lines मेष..मीन, render horo.py DATE/horoscope.png).
 3. Make graphics: make.py DATE/ cards.json "D Mon YYYY" (cards = [CATEGORY, headline, subline, nepal|aus|world]); reels on reel days. Push.
-4. Save /mnt/project-files/posts/DATE-batch.md (times, captions, image paths, source URLs).
+4. Save /mnt/project-files/posts/DATE-batch.md (times, captions, image paths, source URLs) and append the new stories to STORIES-COVERED.md.
 5. Count pending scheduled posts first (list_posts status=scheduled). Schedule as many of tomorrow's posts as fit under 10, in time order. Anything left goes in the midday run.
 ## Top-up runs (9:13 AM, 3:13 PM, 5:13 PM, 10:13 PM Perth; scheduled task "NepaleseInPerth Buffer top-up")
 Buffer free plan holds only 10 pending posts, so slots are refilled as posts go out.

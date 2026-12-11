@@ -1,0 +1,45 @@
+# Stories already covered (dedup log)
+Check this list (and the last 7 days of *-batch.md) BEFORE writing any batch. Judge by the EVENT, not the source or headline. Add every new story here when the batch is written. Keep 14 days; delete older rows.
+Format: date first posted | story (event) | key facts | follow-up allowed only if
+
+| First posted | Story (event) | Notes / follow-up rule |
+|---|---|---|
+| 6 Dec | Nepal vs Uganda (cricket qualifier play-off) | result posted 7 Dec; done |
+| 6 Dec | A$1,500 extra charge on some onshore visa applications (from 28 Nov) | ALSO posted 10 Dec (duplicate, Binod flagged 11 Dec). Do NOT repost unless the rule itself changes |
+| 6 Dec | Nepal scraps "free visa, free ticket" policy | only if implementation news |
+| 6 Dec | Working Holiday visa changes | only if new official change |
+| 6 Dec | NRNA Global Health Conference | done |
+| 6 Dec | Know your work rights (Fair Work) | evergreen; max once a month |
+| 6 Dec | Stricter German visa process in Kathmandu | done |
+| 6 Dec | Nepal and the EU Air Safety List | only if EU decision |
+| 6 Dec | Nepal FM / migrant worker welfare at Doha Forum | ALSO posted 9 Dec (duplicate). Done |
+| 6 Dec | Bhote Koshi / monsoon flood survivors, flood victims declared dead (8 Dec), flood disaster status extended (9 Dec) | covered 3 times; skip unless a major new decision |
+| 6 Dec | Karnali snow and forecasts | done |
+| 6 Dec | TU paid internships | done |
+| 6 Dec | No Nepali players on IPL 2027 auction list | only after the auction |
+| 6 Dec | Shark Tank Nepal: Maike Thekuwa | done |
+| 7 Dec | Kathmandu power cut | done |
+| 7 Dec | Skilled visa EOI moves to ImmiAccount | ALSO reel 8 Dec (same story). Done |
+| 8 Dec | WA granny flat grants + rent relief extended | done |
+| 8 Dec | Student visa: 17 visa types can't apply onshore | only if rule changes |
+| 8 Dec | International students underpaid $3.18b (Fair Work) | done |
+| 8 Dec | Dr Uday Narayan Yadav, ANU | done |
+| 8 Dec | Byas heritage and tourism fair 11-13 Dec | done |
+| 8 Dec | Nepal top-10 hiking treks (reel) | evergreen; repost to TikTok only |
+| 9 Dec | Perth heatwave | only a new heat warning |
+| 9 Dec | Nepal joint elections proposal + voting for Nepalis abroad | only a decision |
+| 9 Dec | Cooperative savings refunds (6,841 depositors) | only new figures/decision |
+| 9 Dec | WA state nomination round (2,178 invitations, 190/491) | next round only |
+| 9 Dec | Dignified menstruation / chhaupadi | done |
+| 10 Dec | Nepal vs UAE preview | result posted 11 Dec; done |
+| 10 Dec | First woman CEO of Nepal Tourism Board (Shraddha Shrestha) | done |
+| 10 Dec | Nepal Infrastructure Summit 2026 | done unless major deal signed |
+| 10 Dec | WA jobs: Kemerton lithium refinery closure + Collie development area | done |
+| 10 Dec | Beach / rip safety | evergreen; max once a fortnight |
+| 10 Dec | New envoys pledge export promotion (FEEN 22%) | done |
+| 11 Dec | Nepal beat UAE by 64 runs (2 wins from 3) | next match result only |
+| 11 Dec | NRNIL + Alpha Plus interest in Bheri 400kV line | only if agreement signed |
+| 11 Dec | 2,800 new Nepal Police / APF posts | done |
+| 11 Dec | Opposition asks President to call Parliament (Monday deadline) | only if House is called / President acts |
+| 11 Dec | Nipah outbreak in India, Nepal steps up surveillance | only if a case in Nepal or official travel advice |
+| 11 Dec | Santa's Symphony in the Park, Sat 12 Dec | done |
