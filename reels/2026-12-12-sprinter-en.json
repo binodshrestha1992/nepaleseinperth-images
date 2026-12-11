@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"NEPAL SPORT","title":"Meet Nepal's fastest teenager","say":"-","say_en":"He's only seventeen, and he's already the fastest man in Nepal. Meet Prabin Rana."},
+{"type":"counter","prefix":"","value":10.49,"decimals":2,"suffix":" seconds","label":"100m gold at Nepal's 10th National Games","say":"-","say_en":"At the National Games in Surkhet, he won the hundred metres in ten point four nine seconds."},
+{"type":"checklist","title":"His rise","items":["10.82: broke a 34-year-old junior record (May)","10.72 in August","10.49 for National Games gold"],"say":"-","say_en":"In May, he broke a thirty-four year old national junior record. By August he ran ten point seven two, and now ten point four nine."},
+{"type":"checklist","title":"What drives him","items":["Trains six days a week","First inspiration: Usain Bolt","Goal: raise Nepal's flag abroad"],"say":"-","say_en":"He trains six days a week. His first inspiration was Usain Bolt, and his dream is to raise Nepal's flag on the world stage."},
+{"type":"cta","text":"Send him some love below","note":"Source: The Kathmandu Post. Original graphics.","say":"-","say_en":"Drop a message of support in the comments, and share to cheer him on."}]}

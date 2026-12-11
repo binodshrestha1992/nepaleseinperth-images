@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"CRICKET IN PERTH","title":"Test cricket at Optus Stadium","say":"-","say_en":"Cricket fans, the summer's first Test is on right here in Perth."},
+{"type":"checklist","title":"Australia v New Zealand","items":["First Test, Optus Stadium","Wed 9 to Sun 13 December","Play starts 10:20am Perth time"],"say":"-","say_en":"It's Australia against New Zealand at Optus Stadium, from Wednesday the ninth to Sunday the thirteenth of December. Play starts at ten twenty in the morning."},
+{"type":"counter","prefix":"","value":2,"decimals":0,"suffix":" days left","label":"Saturday and Sunday this weekend","say":"-","say_en":"There are two days of play left this weekend."},
+{"type":"checklist","title":"Can't go?","items":["Watch free on Seven","Stream on 7plus"],"say":"-","say_en":"Can't make it to the stadium? You can watch it free on Seven, or stream it on seven plus."},
+{"type":"cta","text":"Going to the cricket? Comment below","note":"Sources: Optus Stadium, CompareTV. Not a paid post. Original graphics, no match footage.","say":"-","say_en":"Are you going to the cricket this weekend? Tell us in the comments."}]}
