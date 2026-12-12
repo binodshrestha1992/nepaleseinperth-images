@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"NEPAL CRICKET","title":"Three wins in a row for Nepal","say":"-","say_en":"Nepal have done it again! A three-wicket win over Jersey in Kirtipur."},
+{"type":"counter","prefix":"","value":168,"decimals":0,"suffix":" for 9","label":"Jersey's total","say":"-","say_en":"Jersey batted first and made a hundred and sixty-eight for nine."},
+{"type":"checklist","title":"Nepal's heroes","items":["Rohit Paudel 60 off 83","Basir Ahmad 51 and 3 wickets","Abhishek Gautam 3 wickets"],"say":"-","say_en":"Captain Rohit Paudel made sixty. Basir Ahmad hit his first one-day fifty and took three wickets, and Abhishek Gautam took three more."},
+{"type":"counter","prefix":"","value":64,"decimals":0,"suffix":" balls to spare","label":"Won by 3 wickets","say":"-","say_en":"Nepal chased it down with sixty-four balls to spare. That's three wins in a row!"},
+{"type":"cta","text":"Who's your star? Comment below","note":"Source: The Kathmandu Post. Original graphics, no match footage.","say":"-","say_en":"Who was your star of the match? Tell us in the comments, and follow for more Nepal cricket."}]}
