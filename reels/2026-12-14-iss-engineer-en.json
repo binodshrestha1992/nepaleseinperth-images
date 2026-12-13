@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"NEPALI PRIDE","title":"From Jhapa to the Space Station","say":"-","say_en":"From Jhapa to the International Space Station. Meet Prakash Bajgain."},
+{"type":"checklist","title":"His journey","items":["School in Jhapa, plus-two in Kathmandu","Aerospace degree, New York","Master's, Johns Hopkins University"],"say":"-","say_en":"He went to school in Jhapa, did his plus-two in Kathmandu, then studied aerospace engineering in New York and at Johns Hopkins University."},
+{"type":"checklist","title":"On the ISS","items":["Lead engineer on new solar array wings","Launched October 2026","First Nepali on an ISS project"],"say":"-","say_en":"He was a lead engineer on new solar array wings for the space station. They launched in October, and he's the first Nepali to work on a space station project."},
+{"type":"counter","prefix":"up to ","value":30,"decimals":0,"suffix":"%","label":"more power for the station, he says","say":"-","say_en":"He says the new arrays boost the station's power by up to thirty percent."},
+{"type":"cta","text":"Share to inspire a young Nepali","note":"Source: The Kathmandu Post. Original graphics.","say":"-","say_en":"Share this with a young Nepali who dreams big."}]}

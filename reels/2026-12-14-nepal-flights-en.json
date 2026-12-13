@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"TRAVELLING HOME?","title":"New rules for Nepal's domestic flights","say":"-","say_en":"Flying around Nepal these holidays? Airlines now have new rules for delays and cancellations."},
+{"type":"counter","prefix":"","value":2,"decimals":0,"suffix":"+ hour delay","label":"Airline must give meals and refreshments","say":"-","say_en":"If your flight is delayed by two hours or more, the airline must give you meals and refreshments."},
+{"type":"checklist","title":"Delayed flight","items":["Meals and refreshments","Free rerouting or rescheduling"],"say":"-","say_en":"They also have to reroute or reschedule you at no extra cost."},
+{"type":"checklist","title":"Last-minute cancellation","items":["Choose a full refund","Or another flight at no extra charge","Refund to your original payment method"],"say":"-","say_en":"If they cancel at the last minute, you can choose a full refund, or another flight at no extra charge."},
+{"type":"cta","text":"Share with family travelling home","note":"Applies to domestic airlines in Nepal. Source: Civil Aviation Authority of Nepal circular, via The Kathmandu Post.","say":"-","say_en":"These rules cover domestic airlines in Nepal. Share this with family travelling home."}]}
