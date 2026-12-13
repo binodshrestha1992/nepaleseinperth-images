@@ -43,3 +43,17 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 11 Dec | Opposition asks President to call Parliament (Monday deadline) | only if House is called / President acts |
 | 11 Dec | Nipah outbreak in India, Nepal steps up surveillance | only if a case in Nepal or official travel advice |
 | 11 Dec | Santa's Symphony in the Park, Sat 12 Dec | done |
+| 12 Dec | Nepal vs Jersey (play-off) | result only next |
+| 12 Dec | UPDATE flood story: IMF approves $105m Rapid Credit Facility | done |
+| 12 Dec | Tatopani border: Nepal pushes China to reopen | only if reopened/decision |
+| 12 Dec | Supreme Court: banks free to sell seized land (Land Act s12C struck down) | done |
+| 12 Dec | Free things in Perth weekend 12-13 Dec | done |
+| 12 Dec | West Test Australia v NZ, Optus Stadium 9-13 Dec | result only if notable |
+| 12 Dec | Prabin Rana, 17, 100m 10.49 National Games gold | only new record/international result |
+| 13 Dec | Nepal beat Jersey by 3 wickets (3rd straight win) | next result only |
+| 13 Dec | UPDATE local elections: EC proposes May 2027 polls | only if date fixed |
+| 13 Dec | Sunday Visa Q&A: VEVO, checking visa conditions | evergreen; not again for 2 months |
+| 14 Dec | Passport booklet supply risk (German suppliers unpaid, ~1 month stock) | only if printing stops/resolved |
+| 14 Dec | Nabita Shrestha 10th national table tennis title | only Olympic qualification news |
+| 14 Dec | Prakash Bajgain (Jhapa), ISS solar array engineer | done |
+| 14 Dec | CAAN domestic airline delay/cancellation rules | done |
