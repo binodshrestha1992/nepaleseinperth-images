@@ -1,0 +1,7 @@
+{"scenes":[
+{"type":"title","tag":"NEPAL CRICKET","title":"Nepal beat Canada! 4 wins from 5","say":"-","say_en":"Nepal beat Canada! That's four wins from five in the World Cup Qualifier Play-off."},
+{"type":"counter","prefix":"","value":199,"decimals":0,"suffix":" all out","label":"Canada's total in Kirtipur","say":"-","say_en":"Canada batted first and were all out for a hundred and ninety-nine."},
+{"type":"checklist","title":"Bowling stars","items":["Sandeep Lamichhane 3 wickets","Gulshan Jha 2 for 22"],"say":"-","say_en":"Sandeep Lamichhane took three wickets, and Gulshan Jha took two for twenty-two."},
+{"type":"counter","prefix":"","value":91,"decimals":0,"suffix":" runs","label":"Kushal Bhurtel, off 102 balls","say":"-","say_en":"Then Kushal Bhurtel smashed ninety-one, and Rohit Paudel added forty-three."},
+{"type":"checklist","title":"The result","items":["Nepal 200 for 5","Won by 5 wickets","About 10 overs to spare"],"say":"-","say_en":"Nepal reached two hundred for five and won by five wickets, with about ten overs to spare."},
+{"type":"cta","text":"Who's your star? Comment below","note":"Sources: The Kathmandu Post, Nepal News. Original graphics, no match footage.","say":"-","say_en":"Who was your star? Tell us in the comments, and follow for more Nepal cricket."}]}

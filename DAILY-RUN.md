@@ -96,7 +96,7 @@ TikTok channel: nepaleseinperth, Buffer channel 6b18affb5ead0a865d64bd7e. Buffer
 3. Adjust the content mix for the coming week: more of the topics/slots that reach the most people, fewer of the weakest. Write the change into this file under "Current mix notes" below.
 4. Post a short summary (under 80 words) in the thread with the report attached.
 
-Current mix notes (8 Dec baseline): ~30 posts, 5–60 reach each, 0 reactions. Visa/student news and community questions reach most, so lean that way for extras.
+Current mix notes (updated 14 Dec, see reports/2026-12-14-engagement.md): FB reels average ~250 reach vs ~26 for image posts. Biggest story of the day = reel (4 reels/day: 12 PM, 5 PM, 8 PM, 9:45 PM). Only 2-3 Nepal-news image cards a day, preferably carousels. Visa/work topics first (FB reels + TikTok photo carousels). Hook in the first 2 seconds (TikTok avg watch 3.8 s). Questions = easy one-word answers. No extra posts before 9 AM besides rashifal and one carousel. 8-10 PM is the best slot.
 
 ## Evening run (~6:47 PM Perth) — prepares TOMORROW
 1. Research fresh news (Nepal, Australian visa/work, Perth/WA, Nepali diaspora). Then run the NO REPEATED NEWS check against STORIES-COVERED.md + last 7 batches and drop repeats.
