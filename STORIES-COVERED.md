@@ -57,3 +57,8 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 14 Dec | Nabita Shrestha 10th national table tennis title | only Olympic qualification news |
 | 14 Dec | Prakash Bajgain (Jhapa), ISS solar array engineer | done |
 | 14 Dec | CAAN domestic airline delay/cancellation rules | done |
+| 15 Dec | Nepal beat Canada by 5 wickets (4 wins from 5) | next result only |
+| 15 Dec | Fog/poor visibility grounds domestic flights (14 Dec) | only a major multi-day disruption |
+| 15 Dec | Nepal hotel ID + written consent rule for adults sharing rooms | only if rule changed/withdrawn |
+| 15 Dec | Tuesday tip: no Medicare deal with Nepal, OSHC | evergreen; not again for 2 months |
+| 15 Dec | Visitor visa 8503 No Further Stay (lodged from 28 Nov 2026) | only if rule changes |
