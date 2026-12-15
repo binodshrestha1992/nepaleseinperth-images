@@ -62,3 +62,6 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 15 Dec | Nepal hotel ID + written consent rule for adults sharing rooms | only if rule changed/withdrawn |
 | 15 Dec | Tuesday tip: no Medicare deal with Nepal, OSHC | evergreen; not again for 2 months |
 | 15 Dec | Visitor visa 8503 No Further Stay (lodged from 28 Nov 2026) | only if rule changes |
+| 16 Dec | 28 charged incl. former labour minister over Rs1.69b sent to Malaysia (Macrotech/Bestinet) | only verdict/major court step |
+| 16 Dec | Nepal electricity trading + transmission opened to private sector (ordinance) | done |
+| 16 Dec | WA Christmas/New Year public holidays 25, 26, 28 Dec, 1 Jan | done for 2026 |
