@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"INVEST FROM ABROAD","title":"Buy Nepali shares from Perth?","say":"-","say_en":"Can you buy Nepali shares from Perth? Here's how it works."},
+{"type":"checklist","title":"3 accounts","items":["Demat: from a CDSC-approved DP","Mero Share: to apply for IPOs","TMS: from a licensed broker"],"say":"-","say_en":"You need three accounts. A Demat account from an approved depository participant, Mero Share to apply for IPOs, and a TMS account from a licensed broker to trade."},
+{"type":"checklist","title":"Documents","items":["Nepali citizenship certificate","Passport and valid visa","Nepali bank account"],"say":"-","say_en":"You'll need your Nepali citizenship certificate, your passport and visa, and a Nepali bank account. Verification is done online by video."},
+{"type":"counter","prefix":"","value":10,"decimals":0,"suffix":"% IPO quota","label":"reserved for Nepali migrant workers","say":"-","say_en":"Nepali migrant workers also get ten percent of public IPO shares reserved. Check with your DP if you qualify."},
+{"type":"cta","text":"Save this and share","note":"Information only, not financial advice. Source: The Kathmandu Post.","say":"-","say_en":"This is information only, not financial advice. Save it and share it with friends."}]}
