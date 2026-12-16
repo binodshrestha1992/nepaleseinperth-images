@@ -65,3 +65,7 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 16 Dec | 28 charged incl. former labour minister over Rs1.69b sent to Malaysia (Macrotech/Bestinet) | only verdict/major court step |
 | 16 Dec | Nepal electricity trading + transmission opened to private sector (ordinance) | done |
 | 16 Dec | WA Christmas/New Year public holidays 25, 26, 28 Dec, 1 Jan | done for 2026 |
+| 17 Dec | UPDATE: President summons House session 23 Dec (76-MP petition) | only session outcome |
+| 17 Dec | How Nepalis abroad can invest in Nepse (Demat/Mero Share/TMS) | evergreen; not again for 2 months |
+| 17 Dec | Siddhababa tunnel opening delayed to 22 March | only when it opens |
+| 17 Dec | Nepal-Japan ESDP worker scheme (draft MoU to Cabinet) | only when signed |
