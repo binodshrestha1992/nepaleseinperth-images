@@ -69,3 +69,6 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 17 Dec | How Nepalis abroad can invest in Nepse (Demat/Mero Share/TMS) | evergreen; not again for 2 months |
 | 17 Dec | Siddhababa tunnel opening delayed to 22 March | only when it opens |
 | 17 Dec | Nepal-Japan ESDP worker scheme (draft MoU to Cabinet) | only when signed |
+| 18 Dec | Four Nepali UNDOF peacekeepers killed in Golan strike, 11 injured | only probe findings/repatriation ceremony |
+| 18 Dec | Rohit Paudel 100th ODI (Nepal v Namibia preview) | result next |
+| 18 Dec | No Nepali ambassador nominee for Australia | only when nominated |
