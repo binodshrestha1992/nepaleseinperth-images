@@ -72,3 +72,6 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 18 Dec | Four Nepali UNDOF peacekeepers killed in Golan strike, 11 injured | only probe findings/repatriation ceremony |
 | 18 Dec | Rohit Paudel 100th ODI (Nepal v Namibia preview) | result next |
 | 18 Dec | No Nepali ambassador nominee for Australia | only when nominated |
+| 19 Dec | UPDATE: Nepal beat Namibia by 8 runs, play-off title + World Cup Qualifier place | only Qualifier fixtures/results |
+| 19 Dec | Mahantha Thakur dies (tribute) | done |
+| 19 Dec | Loss and Damage Fund first round (US$83.6m, 5 countries) excludes Nepal | only if Nepal's proposal approved |
