@@ -1,0 +1,7 @@
+{"scenes":[
+{"type":"title","tag":"NEPAL CRICKET","title":"Nepal beat Namibia by 8 runs!","say":"-","say_en":"Nepal win the title decider! They beat Namibia by eight runs in Kirtipur."},
+{"type":"counter","prefix":"","value":240,"decimals":0,"suffix":" for 8","label":"Nepal's total in 50 overs","say":"-","say_en":"Batting first, Nepal made two hundred and forty for eight."},
+{"type":"checklist","title":"Key players","items":["Dev Khanal 57","Gulshan Jha 31* off 15 + 2 wickets","Lalit Rajbanshi 4 for 58"],"say":"-","say_en":"Dev Khanal top scored with fifty-seven. Gulshan Jha smashed thirty-one off fifteen balls, then took two wickets. And Lalit Rajbanshi took four for fifty-eight."},
+{"type":"counter","prefix":"","value":232,"decimals":0,"suffix":" all out","label":"Namibia fell 8 runs short","say":"-","say_en":"Namibia were all out for two hundred and thirty-two, with one ball left."},
+{"type":"checklist","title":"What it means","items":["Play-off title for Nepal","A place in the World Cup Qualifier","Won in Rohit Paudel's 100th ODI"],"say":"-","say_en":"That gives Nepal the play-off title and a place in the World Cup Qualifier, in Rohit Paudel's hundredth ODI."},
+{"type":"cta","text":"Who was your hero? Comment below","note":"Sources: Ratopati, CricTracker, Nepalnews. Original graphics, no match footage.","say":"-","say_en":"Who was your hero? Tell us in the comments, and follow for more Nepal cricket."}]}
