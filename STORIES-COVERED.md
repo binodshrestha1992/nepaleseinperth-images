@@ -75,3 +75,7 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 19 Dec | UPDATE: Nepal beat Namibia by 8 runs, play-off title + World Cup Qualifier place | only Qualifier fixtures/results |
 | 19 Dec | Mahantha Thakur dies (tribute) | done |
 | 19 Dec | Loss and Damage Fund first round (US$83.6m, 5 countries) excludes Nepal | only if Nepal's proposal approved |
+| 20 Dec | NRB: first-home loans up to 40 years (from 35) | only if NRN eligibility rule announced |
+| 20 Dec | Govinda KC 26th hunger strike (Geta medical college standards) | only if strike ends / decision on Geta |
+| 20 Dec | Sunday Visa Q&A: bridging visas A/B, travel | evergreen; not again for 2 months |
+| 20 Dec (skipped) | Passport suppliers threaten to halt printing by end-Dec | post only if services actually stop/resolve |
