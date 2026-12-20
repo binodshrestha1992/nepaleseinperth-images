@@ -79,3 +79,6 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 20 Dec | Govinda KC 26th hunger strike (Geta medical college standards) | only if strike ends / decision on Geta |
 | 20 Dec | Sunday Visa Q&A: bridging visas A/B, travel | evergreen; not again for 2 months |
 | 20 Dec (skipped) | Passport suppliers threaten to halt printing by end-Dec | post only if services actually stop/resolve |
+| 21 Dec | Kathmandu power cuts (grid upgrades, NEA schedule to 27 Dec) | only a major new outage/load-shedding announcement |
+| 21 Dec | Prithvi Highway closed 12–4 PM daily near Khatouti bridge, 20–25 Dec | done |
+| 21 Dec (skipped) | Free reprint of licences burnt in Gen Z protests (under consideration) | only when decided |
