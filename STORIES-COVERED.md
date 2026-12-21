@@ -82,3 +82,5 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 21 Dec | Kathmandu power cuts (grid upgrades, NEA schedule to 27 Dec) | only a major new outage/load-shedding announcement |
 | 21 Dec | Prithvi Highway closed 12–4 PM daily near Khatouti bridge, 20–25 Dec | done |
 | 21 Dec (skipped) | Free reprint of licences burnt in Gen Z protests (under consideration) | only when decided |
+| 22 Dec | Perth Christmas/New Year shopping hours 2026 | done for 2026 |
+| 22 Dec | Driving in WA on an overseas licence (temp visa vs PR 3 months; Nepal not in 14 newly recognised) | evergreen; not again for 2 months |
