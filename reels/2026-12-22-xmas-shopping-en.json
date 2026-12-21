@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"PERTH CHRISTMAS","title":"Christmas shopping hours in Perth","say":"-","say_en":"Last-minute Christmas shopping in Perth? Here are the official trading hours."},
+{"type":"checklist","title":"Up to Christmas Eve","items":["Mon 21 to Thu 24 Dec","7 AM to 9 PM","Larger stores"],"say":"-","say_en":"From Monday the twenty-first to Christmas Eve, larger stores in Perth can open from seven a.m. to nine p.m."},
+{"type":"checklist","title":"Christmas and Boxing Day","items":["Fri 25 Dec: closed","Sat 26 Dec: 8 AM to 6 PM","Sun 27 and Mon 28: 8 AM to 6 PM"],"say":"-","say_en":"Shops are closed on Christmas Day. Boxing Day, Sunday and Monday the twenty-eighth are eight a.m. to six p.m."},
+{"type":"checklist","title":"New Year","items":["Tue 29 to Thu 31 Dec: 8 AM to 9 PM","New Year's Day: 8 AM to 6 PM"],"say":"-","say_en":"Then eight to nine from the twenty-ninth to New Year's Eve, and eight to six on New Year's Day."},
+{"type":"cta","text":"Save this and share it","note":"Source: WA Government (Perth metro hours). Regional WA differs. Original graphics.","say":"-","say_en":"Regional WA has different hours. Save this, share it, and watch out for online shopping scams."}]}
