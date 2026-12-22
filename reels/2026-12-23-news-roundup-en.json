@@ -1,0 +1,7 @@
+{"scenes":[
+{"type":"title","tag":"TODAY'S NEWS","title":"Wednesday's news in 40 seconds","say":"-","say_en":"Here's Wednesday's news for Nepalis in Perth."},
+{"type":"checklist","title":"In memory","items":["Four Nepali UN peacekeepers","Bodies due home today","UN investigation under way"],"say":"-","say_en":"The bodies of four Nepali UN peacekeepers killed in the Golan are due in Kathmandu today. The UN has opened an investigation. Our thoughts are with their families."},
+{"type":"checklist","title":"Nepal health","items":["Supreme Court order","Free kidney transplants for the poor","Dialysis included"],"say":"-","say_en":"Nepal's Supreme Court has ordered the government to make kidney transplants, dialysis and related care free for poor patients."},
+{"type":"checklist","title":"Perth","items":["NYE fireworks 8:30 PM and midnight","Free Transperth midnight to 6 AM"],"say":"-","say_en":"In Perth, New Year's Eve fireworks are at eight thirty and midnight, and public transport is free from midnight."},
+{"type":"checklist","title":"WA summer safety","items":["Advice, Watch and Act, Emergency","Check Emergency WA"],"say":"-","say_en":"And it's bushfire season. Know the three warning levels and check Emergency WA."},
+{"type":"cta","text":"Follow for daily news","note":"Sources: The Kathmandu Post, Transperth, DFES. Original graphics.","say":"-","say_en":"Follow Nepalese in Perth for your daily news."}]}

@@ -1,0 +1,7 @@
+{"scenes":[
+{"type":"title","tag":"WA SUMMER SAFETY","title":"Know the three bushfire warnings","say":"-","say_en":"It's bushfire season in WA. Do you know the three warning levels?"},
+{"type":"checklist","title":"1. Advice (yellow)","items":["Fire is active","No immediate threat","Stay informed, avoid smoke"],"say":"-","say_en":"Advice, in yellow, means a fire is active but there's no immediate threat. Stay informed and avoid the smoke."},
+{"type":"checklist","title":"2. Watch and Act (orange)","items":["Possible threat to you","Get ready to leave","Watch for embers"],"say":"-","say_en":"Watch and Act, in orange, means there's a possible threat. Prepare to leave, or prepare to take shelter."},
+{"type":"checklist","title":"3. Emergency Warning","items":["Red: you may be in danger","Leave now or shelter","Follow the warning"],"say":"-","say_en":"Emergency Warning, in red, means you may be in danger. Act now. Leave, or take shelter, as the warning says."},
+{"type":"checklist","title":"Where to check","items":["Emergency WA website","13 DFES (13 3337)","ABC Radio"],"say":"-","say_en":"Check Emergency WA, call thirteen D F E S, or listen to ABC Radio. If your life is in danger, call triple zero."},
+{"type":"cta","text":"Share with someone new to WA","note":"Source: DFES, Australian Warning System. General information only. Original graphics.","say":"-","say_en":"Share this with someone who's new to WA."}]}
