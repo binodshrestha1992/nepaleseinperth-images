@@ -84,3 +84,8 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 21 Dec (skipped) | Free reprint of licences burnt in Gen Z protests (under consideration) | only when decided |
 | 22 Dec | Perth Christmas/New Year shopping hours 2026 | done for 2026 |
 | 22 Dec | Driving in WA on an overseas licence (temp visa vs PR 3 months; Nepal not in 14 newly recognised) | evergreen; not again for 2 months |
+| 23 Dec | Perth New Year's Eve 2026: fireworks 8:30 PM + midnight, free Transperth midnight–6 AM | done for 2026 |
+| 23 Dec | Bushfire warning levels (Advice / Watch and Act / Emergency Warning), where to check | evergreen; not again for 2 months unless a major Perth fire |
+| 23 Dec | UPDATE peacekeepers: bodies due in Kathmandu 23 Dec | only UN/IDF probe findings |
+| 23 Dec | Supreme Court orders free kidney transplants/dialysis for poor patients | only full verdict/implementation news |
+| 23 Dec (skipped) | Nepal beat Kuwait by 210 runs (6/6 in play-offs) | Qualifier (Feb, Africa) fixtures/results only |
