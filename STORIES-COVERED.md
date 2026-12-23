@@ -89,3 +89,8 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 23 Dec | UPDATE peacekeepers: bodies due in Kathmandu 23 Dec | only UN/IDF probe findings |
 | 23 Dec | Supreme Court orders free kidney transplants/dialysis for poor patients | only full verdict/implementation news |
 | 23 Dec (skipped) | Nepal beat Kuwait by 210 runs (6/6 in play-offs) | Qualifier (Feb, Africa) fixtures/results only |
+| 24 Dec | NRN citizens: draft bill for visa-free entry, property/inheritance, investment rights | only cabinet approval / passed into law |
+| 24 Dec | NRN category on Nepali driving licences (DoTM, within days) | only the renew-from-abroad scheme launch |
+| 24 Dec | UPDATE peacekeepers: Israel admits serious error, will share findings | only the published report / compensation |
+| 24 Dec | Leaving Australia: claim super via DASP (ATO) | evergreen; not again for 2 months |
+| 24 Dec | Christmas Eve greeting | done for 2026 |
