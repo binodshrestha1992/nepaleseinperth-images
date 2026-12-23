@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"NRN NEWS","title":"New rights planned for NRN citizens","say":"-","say_en":"Are you an Australian citizen of Nepali origin? Nepal is planning new rights for you."},
+{"type":"checklist","title":"What's happening","items":["Draft bill by Nepal's Foreign Ministry","Changes four laws","Not passed yet"],"say":"-","say_en":"Nepal's Foreign Ministry has drafted a bill that changes four laws. It's still a draft and hasn't been passed."},
+{"type":"checklist","title":"Who it's for","items":["NRN citizenship holders","Nepalis with foreign citizenship","About 10,000 so far"],"say":"-","say_en":"It's for holders of non-resident Nepali citizenship, people who took a foreign citizenship. About ten thousand people have it so far."},
+{"type":"checklist","title":"Proposed rights","items":["Visa-free entry and stay","Own and inherit land and houses","Invest and send profits abroad","Work without a labour permit"],"say":"-","say_en":"Proposed rights include visa-free entry, owning and inheriting land and houses, investing and sending profits abroad, and working without a labour permit."},
+{"type":"cta","text":"Share with family abroad","note":"Source: The Kathmandu Post. Draft proposal, not law yet. General information only. Original graphics.","say":"-","say_en":"Remember, it's a draft, not law yet. Share this with family abroad."}]}

@@ -1,0 +1,7 @@
+{"scenes":[
+{"type":"title","tag":"MONEY: LEAVING AUSTRALIA","title":"Leaving Australia? Claim your super","say":"-","say_en":"Going back home for good? Don't leave your super behind."},
+{"type":"checklist","title":"Who can claim","items":["Worked on a temporary visa","Visa has ended","You've left Australia","Not a citizen or PR"],"say":"-","say_en":"If you worked here on a temporary visa, your visa has ended, and you've left Australia, you can claim your super. It's called the DASP."},
+{"type":"checklist","title":"How to apply","items":["ATO DASP online system","It's free","Submit after you leave"],"say":"-","say_en":"Apply free through the ATO's DASP online system. You can start in Australia, but you submit after you've left."},
+{"type":"checklist","title":"Tax taken out","items":["Usually 35%","65% for working holiday makers","Paid within about 28 days"],"say":"-","say_en":"Tax is taken out. Usually thirty five percent, or sixty five percent for working holiday makers. Payment usually comes within twenty eight days."},
+{"type":"checklist","title":"Don't forget","items":["Not claimed after 6 months","Your fund sends it to the ATO","You can still claim it there"],"say":"-","say_en":"If you don't claim within six months, your fund sends it to the ATO, and you claim it from there instead."},
+{"type":"cta","text":"Save this for later","note":"Source: ATO. General information only, not financial or tax advice. Original graphics.","say":"-","say_en":"This is general information only. Save it and share it with a friend."}]}
