@@ -94,3 +94,6 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 24 Dec | UPDATE peacekeepers: Israel admits serious error, will share findings | only the published report / compensation |
 | 24 Dec | Leaving Australia: claim super via DASP (ATO) | evergreen; not again for 2 months |
 | 24 Dec | Christmas Eve greeting | done for 2026 |
+| 25 Dec | Boxing Day sales: consumer rights (faulty goods, change of mind, gift cards 3 yrs) | evergreen; not again for 2 months (OK for post-NY sales only if a rule changes) |
+| 25 Dec | Beach/rip safety reel (hot Christmas, ~34°C) | evergreen; max once a fortnight (next from 8 Jan) |
+| 25 Dec (skipped) | House special session: 15 ordinances tabled, adjourned to 28 Dec | only outcome on/after 28 Dec |
