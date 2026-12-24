@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"BOXING DAY SALES","title":"Know your rights before you shop","say":"-","say_en":"Hitting the Boxing Day sales tomorrow? Here's what the law says in Western Australia."},
+{"type":"checklist","title":"Faulty item?","items":["Repair, replace or refund","Sale items too","Keep your receipt"],"say":"-","say_en":"If something is faulty, unsafe, or not as described, you're entitled to a repair, replacement or refund. That includes sale items. Keep your receipt or bank statement."},
+{"type":"checklist","title":"Changed your mind?","items":["No automatic refund","Check the store's policy"],"say":"-","say_en":"Changed your mind? The law doesn't give you an automatic refund. Check the store's return policy before you buy."},
+{"type":"checklist","title":"Gift cards","items":["Most last at least 3 years","Check the expiry date"],"say":"-","say_en":"Got a gift card for Christmas? Most must last at least three years, but check the date."},
+{"type":"cta","text":"Need help? 1300 30 40 54","note":"Source: WA Consumer Protection. General information only. Original graphics.","say":"-","say_en":"Need help? Call WA Consumer Protection on one three hundred, thirty, forty, fifty four. Happy shopping!"}]}

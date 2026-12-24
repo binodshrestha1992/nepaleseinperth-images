@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"HOT CHRISTMAS IN PERTH","title":"Beach day? Stay safe","say":"-","say_en":"Perth is in for a hot Christmas, around thirty four degrees. Heading to the beach? Here's how to stay safe."},
+{"type":"checklist","title":"Before you swim","items":["Pick a patrolled beach","Swim between red and yellow flags","Never swim alone"],"say":"-","say_en":"Choose a patrolled beach and swim between the red and yellow flags. Never swim alone, and keep kids within arm's reach."},
+{"type":"checklist","title":"Caught in a rip?","items":["Stay calm","Float, don't fight it","Raise your arm for help"],"say":"-","say_en":"If a rip pulls you out, stay calm. Float, don't fight the current, and raise your arm to signal for help."},
+{"type":"checklist","title":"Beat the heat","items":["Drink plenty of water","Sunscreen, hat and shade","Emergency: call 000"],"say":"-","say_en":"Drink plenty of water, wear sunscreen and a hat, and find shade. In an emergency, call triple zero."},
+{"type":"cta","text":"Share with friends going to the beach","note":"Sources: Surf Life Saving Australia safety advice; forecast via ABC News. General information only. Original graphics.","say":"-","say_en":"Merry Christmas from Nepalese in Perth. Share this with friends heading to the beach."}]}
