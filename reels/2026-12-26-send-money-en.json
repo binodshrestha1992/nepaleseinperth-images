@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"MONEY","title":"Sending money to Nepal?","say":"-","say_en":"Sending money home to Nepal? Here's how to get more of it there safely."},
+{"type":"checklist","title":"Compare what arrives","items":["Exchange rate","Transfer fees","Fees the receiver pays"],"say":"-","say_en":"Don't just look at the fee. Compare the exchange rate, the transfer fee, and any fee your family pays. What matters is how much actually arrives."},
+{"type":"checklist","title":"Use a registered provider","items":["Banks or money transfer services","Registered with AUSTRAC","Check the AUSTRAC register"],"say":"-","say_en":"Use a bank or a money transfer service registered with AUSTRAC. You can check the register before you send."},
+{"type":"checklist","title":"Watch for scams","items":["Scam money is hard to get back","Something wrong? Call your provider fast","Complaints: AFCA"],"say":"-","say_en":"Money sent to a scammer is almost impossible to get back. If something goes wrong, call your provider straight away. You can complain to AFCA."},
+{"type":"cta","text":"Save and share","note":"Source: Moneysmart (ASIC). Information only, not financial advice. Original graphics.","say":"-","say_en":"This is general information, not financial advice. Save it and share it with a friend."}]}

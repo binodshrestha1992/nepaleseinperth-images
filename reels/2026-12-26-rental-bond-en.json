@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"RENTING IN PERTH","title":"Renting in WA? Know your bond","say":"-","say_en":"Renting a place in Perth? Here's what you need to know about your bond."},
+{"type":"checklist","title":"How much","items":["Bond: up to 4 weeks' rent","Pet bond: up to $350","Rent in advance: up to 2 weeks"],"say":"-","say_en":"In WA, the bond is up to four weeks' rent. A pet bond is up to three hundred and fifty dollars, and rent in advance is up to two weeks."},
+{"type":"checklist","title":"Where it goes","items":["Lodged with Bonds Administration","Within 14 days","You get a record"],"say":"-","say_en":"The landlord must lodge your bond with the government's Bonds Administration within fourteen days. You'll get a record of it."},
+{"type":"checklist","title":"Moving in and out","items":["Get the condition report first","Take photos","Release needs a signed form"],"say":"-","say_en":"Get the property condition report before you move in, and take photos. To get your bond back, everyone signs a release form, or it goes to a decision."},
+{"type":"cta","text":"Questions? 1300 30 40 54","note":"Source: WA Consumer Protection. General information only. Original graphics.","say":"-","say_en":"Questions? Call WA Consumer Protection. Share this with someone looking for a room."}]}
