@@ -114,3 +114,18 @@ d. Post in the thread only if something fails.
 ## Midday run (~12:13 PM Perth) — finishes TODAY
 6. Check today's posts published OK; schedule any of today's batch not yet scheduled (future times only). Keep pending <= 10.
 7. Post in the thread only if something fails.
+
+## Crime news about Nepalis abroad (Binod asked 25 Dec 2026), also in TikTok videos
+- Include 1–2 crime stories a day when there are real ones (skip the day if none). Good formats: a "CRIME WATCH: NEPALIS ABROAD" image card and/or a weekly-style "Crime watch" reel (2–3 stories), posted on FB AND TikTok.
+- Trusted sources only: The Kathmandu Post, Kantipur/ekantipur, OnlineKhabar English, Republica, PTI/ABC/SBS/Reuters, or official police/government releases. Never social-media rumours or a single unverified report.
+- NO photo of any person (suspect, victim or family). Text-only original graphics.
+- Always "alleged"/"accused"; say "not charged"/"not proven" where true; give both sides when disputed. Never call anyone guilty before a conviction.
+- Don't name suspects or victims (say "a 22-year-old student"). Never identify victims of sexual offences, children, or families of the dead.
+- Skip graphic/gory cases (e.g. the Tokyo stillborn case), suicides, and anything that would shame the community. No hate: never frame crime as about Nepalis as a group, castes, religions or other nationalities.
+- Prefer stories with a safety lesson: worker exploitation, trafficking, fake job offers, scam centres, visa/manpower fraud, Nepalis rescued.
+- Australia cases: report only what police/court have released, no comment on guilt (contempt/defamation risk).
+- Log every crime story in STORIES-COVERED.md like any other story (no repeats).
+
+## Branding (Binod asked 25 Dec 2026)
+- logo.png (original badge) is now on every image card (bottom-right) and as a corner watermark on reels.
+- anim_reel.py auto-adds a "Please follow our page / NepaleseInPerth / Facebook | TikTok" end card with the logo and voice line. Don't add your own follow scene; set "no_outro": true only if needed.

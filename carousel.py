@@ -1,3 +1,4 @@
+import os
 # Usage: python3 carousel.py OUTDIR carousel.json "9 Dec 2026"
 # carousel.json: [{"id":"02","cat":"NEPAL ELECTIONS","theme":"nepal|aus|world",
 #                  "slides":[{"title":"...","points":["...","..."]}, ...], "source":"Nepal News"}]
@@ -53,6 +54,7 @@ for it in json.load(open(src)):
             d.text((80+(ps+14)/2-d.textlength(s,font=fn)/2,y+8),s,font=fn,fill="white")
             for l in lines: d.text((170,y),l,font=fpnt,fill=GREY); y+=int(ps*1.3)
             y+=24
+        _lg=Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"logo.png")).convert("RGBA").resize((120,120)); im.paste(_lg,(920,930),_lg)
         im.save(f"{out}/post-{it['id']}-{k}.png")
     # final slide
     im,d,a=frame(it,n,n)
@@ -66,5 +68,6 @@ for it in json.load(open(src)):
     if it.get("source"):
         fsrc=ImageFont.truetype(R,32); l="Source: "+it["source"]
         for ln in wrapw(d,l,fsrc,880): d.text((540-d.textlength(ln,font=fsrc)/2,y+200),ln,font=fsrc,fill=GREY); y+=42
+    _lg=Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"logo.png")).convert("RGBA").resize((120,120)); im.paste(_lg,(920,930),_lg)
     im.save(f"{out}/post-{it['id']}-{n}.png")
 print("ok")

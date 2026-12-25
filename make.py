@@ -1,3 +1,4 @@
+import os
 from PIL import Image, ImageDraw, ImageFont
 import textwrap, sys
 B="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"; R="/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
@@ -37,4 +38,5 @@ for i,(cat,head,sub,theme) in enumerate(posts,1):
     for l in sl: d.text((80,y),l,font=sf,fill=(60,66,84)); y+=int(ss*1.3)
     ff=ImageFont.truetype(B,32); d.text((80,1000),"NepaleseInPerth",font=ff,fill=RED)
     d.text((80+d.textlength("NepaleseInPerth  ",font=ff),1000),"| "+DATE,font=ImageFont.truetype(R,32),fill=DARK)
+    _lg=Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"logo.png")).convert("RGBA").resize((120,120)); im.paste(_lg,(920,930),_lg)
     im.save(sys.argv[1]+f"/post-{i:02d}.png")

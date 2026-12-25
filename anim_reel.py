@@ -38,6 +38,11 @@ def text_c(d,y,s,f,fill,w=900,lh=1.3):
         d.text(((W-d.textlength(l,font=f))/2,y),l,font=f,fill=fill); y+=int(f.size*lh)
     return y
 def lerp(a,b,t): return tuple(int(a[i]+(b[i]-a[i])*t) for i in range(3))
+LOGO=Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"logo.png")).convert("RGBA")
+LOGO_S=LOGO.resize((130,130),Image.LANCZOS); _lc={}
+def logo_at(sz):
+    if sz not in _lc: _lc[sz]=LOGO.resize((sz,sz),Image.LANCZOS)
+    return _lc[sz]
 BG=Image.new("RGB",(W,H))
 _d=ImageDraw.Draw(BG)
 for y in range(H): _d.line([(0,y),(W,y)],fill=lerp((10,18,52),(28,44,110),y/H))
@@ -48,6 +53,7 @@ def background(t):
         d.ellipse([x-r,y-r,x+r,y+r],fill=col)
     d.rectangle([0,0,W,24],fill=RED); d.rectangle([0,24,W,36],fill=BLUE)
     f=F(FB,40); s="NepaleseInPerth"; d.text(((W-d.textlength(s,font=f))/2,1830),s,font=f,fill=GOLD)
+    im.paste(LOGO_S,(W-170,60),LOGO_S)
     return im
 def layer(): im=Image.new("RGBA",(W,H),(0,0,0,0)); return im,ImageDraw.Draw(im)
 def scene_title(sc,t,d):
@@ -133,8 +139,18 @@ def scene_cta(sc,t,d):
     if sc.get("note"):
         fn=F(FR,40); y=1350
         for l in wrap(d,sc["note"],fn,900): d.text(((W-d.textlength(l,font=fn))/2,y),l,font=fn,fill=(255,255,255,int(200*ease((t-1)/0.6)))); y+=52
+def scene_outro(sc,t,d):
+    q=back(t/0.6); sz=max(2,int(560*q)); lg=logo_at(sz); L.paste(lg,((W-sz)//2,560-sz//2+40),lg)
+    p=ease((t-0.5)/0.5); a=int(255*p)
+    y=text_c(d,960+40*(1-p),"Please follow our page",F(FB,84),WHITE+(a,))
+    y=text_c(d,y+20,"NepaleseInPerth",F(FB,96),GOLD+(a,))
+    text_c(d,y+30,"Facebook  |  TikTok",F(FB,52),WHITE+(a,))
+    p2=ease((t-1.0)/0.5)
+    if p2>0: text_c(d,1450,"Daily news, tips and rashifal for Nepalis in Perth",F(FR,46),WHITE+(int(220*p2),))
 # --- timing from narration
-scenes=S["scenes"]; segs=[]; dur=[]
+scenes=S["scenes"]
+if not S.get("no_outro"): scenes=scenes+[{"type":"outro","say":"-","say_en":"Please follow Nepalese in Perth for daily news and tips."}]
+segs=[]; dur=[]
 for k,sc in enumerate(scenes):
     if VOICED:
         w=f"{tmp}/n{k:02d}.wav"; d0=voice.tts(sc.get("say_en",sc["say"]) if voice.LANG=="en" else sc["say"],w); segs.append(w); dur.append(max(3.5,d0+1.2))
@@ -149,7 +165,7 @@ N=int(total*FPS)
 for fi in range(N):
     T=fi/FPS; k=max(i for i in range(len(starts)) if starts[i]<=T); sc=scenes[k]; t=T-starts[k]
     im=background(T); L,d=layer()
-    {"title":scene_title,"counter":scene_counter,"donut":scene_donut,"cta":scene_cta,"rank":scene_rank}.get(sc["type"],lambda s,t,d:None)(sc,t,d)
+    {"title":scene_title,"counter":scene_counter,"donut":scene_donut,"cta":scene_cta,"rank":scene_rank,"outro":scene_outro}.get(sc["type"],lambda s,t,d:None)(sc,t,d)
     if sc["type"]=="checklist": scene_checklist(sc,t,d,dur[k])
     a=min(clamp(t/TR),clamp((dur[k]-t)/TR)) if k not in (0,) else min(1,clamp((dur[k]-t)/TR))
     if a<1: L.putalpha(L.getchannel("A").point(lambda v:int(v*a)))
