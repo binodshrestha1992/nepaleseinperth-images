@@ -97,3 +97,7 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 25 Dec | Boxing Day sales: consumer rights (faulty goods, change of mind, gift cards 3 yrs) | evergreen; not again for 2 months (OK for post-NY sales only if a rule changes) |
 | 25 Dec | Beach/rip safety reel (hot Christmas, ~34°C) | evergreen; max once a fortnight (next from 8 Jan) |
 | 25 Dec (skipped) | House special session: 15 ordinances tabled, adjourned to 28 Dec | only outcome on/after 28 Dec |
+| 26 Dec | Sending money to Nepal (Moneysmart tips: compare rate/fees, AUSTRAC-registered, scams) — reel + bank-or-app question | Moneysmart | Evergreen; not again for 2 months |
+| 26 Dec | WA rental bonds (4 weeks max, pet bond $350, 14-day lodging, condition report) — carousel + reel | WA Consumer Protection | Evergreen; not again for 2 months |
+| 26 Dec | Nepal co-hosts ICC U19 Women's T20 World Cup (21 Jan–6 Feb, Kirtipur/Mulpani, free entry, Rohit Paudel ambassador) | Kathmandu Post | Next only Nepal's fixtures/results |
+| 26 Dec | UPDATE Malaysia MACC arrests unnamed diplomat over Nepali worker biomedical fees (alleged) | Kathmandu Post | Next only charges or verdict |
