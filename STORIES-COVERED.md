@@ -101,3 +101,6 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 26 Dec | WA rental bonds (4 weeks max, pet bond $350, 14-day lodging, condition report) — carousel + reel | WA Consumer Protection | Evergreen; not again for 2 months |
 | 26 Dec | Nepal co-hosts ICC U19 Women's T20 World Cup (21 Jan–6 Feb, Kirtipur/Mulpani, free entry, Rohit Paudel ambassador) | Kathmandu Post | Next only Nepal's fixtures/results |
 | 26 Dec | UPDATE Malaysia MACC arrests unnamed diplomat over Nepali worker biomedical fees (alleged) | Kathmandu Post | Next only charges or verdict |
+| 26 Dec | CRIME: Dhangadhi student (unnamed) held by Haryana police; family alleges abduction from home, police say border arrest over Oct theft; Nepal raised with India | Kathmandu Post | Next only release/charges/extradition outcome |
+| 26 Dec | CRIME reel: Malaysia diplomat (again, recap), Dhangadhi case, 860+ Nepalis rescued from SE Asia scam centres (MOFA, Aug) | KP, Kantipur | Scam-centre figure: only a new official figure or new rescue |
+| 26 Dec | Skipped crime: Tokyo stillborn case (graphic), Chanda Shrestha forged Indian passport (10 Dec, stale) | — | — |
