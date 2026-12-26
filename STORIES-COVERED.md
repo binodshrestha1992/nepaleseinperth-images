@@ -104,3 +104,9 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 26 Dec | CRIME: Dhangadhi student (unnamed) held by Haryana police; family alleges abduction from home, police say border arrest over Oct theft; Nepal raised with India | Kathmandu Post | Next only release/charges/extradition outcome |
 | 26 Dec | CRIME reel: Malaysia diplomat (again, recap), Dhangadhi case, 860+ Nepalis rescued from SE Asia scam centres (MOFA, Aug) | KP, Kantipur | Scam-centre figure: only a new official figure or new rescue |
 | 26 Dec | Skipped crime: Tokyo stillborn case (graphic), Chanda Shrestha forged Indian passport (10 Dec, stale) | — | — |
+| 27 Dec | Job scam warning signs + what to do (Scamwatch, IDCARE 1800 595 160) — reel | Scamwatch | Evergreen; not again for 2 months |
+| 27 Dec | Student visa work hours (48/fortnight in semester, unlimited in official breaks, only after course starts) — carousel + reel | Dept of Education, UWA, Fair Work | Evergreen; not again for 2 months |
+| 27 Dec | Nepal heavy snowfall warning, western mountains 26–29 Dec (DHM) | OnlineKhabar | Only a major new weather disaster/road closure |
+| 27 Dec | KL "This Land" exhibition on Nepali migration (Ilham Gallery, to 9 May 2027) | Kathmandu Post | Done |
+| 27 Dec | Sunday Visa Q&A invite (no topic) | — | Answer common questions next Sunday |
+| 27 Dec (skipped) | Crime: no fresh story; Haryana case no new development; foreign-job fraud arrests (26 Nov) stale | — | — |
