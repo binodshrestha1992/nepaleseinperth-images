@@ -110,3 +110,7 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 27 Dec | KL "This Land" exhibition on Nepali migration (Ilham Gallery, to 9 May 2027) | Kathmandu Post | Done |
 | 27 Dec | Sunday Visa Q&A invite (no topic) | — | Answer common questions next Sunday |
 | 27 Dec (skipped) | Crime: no fresh story; Haryana case no new development; foreign-job fraud arrests (26 Nov) stale | — | — |
+| 28 Dec | UPDATE NRN driving licence service due to start 28 Dec (EDLVRS; abroad renewal still being tested) — reel + carousel | Kathmandu Post (DoTM) | Only when online renewal from abroad actually launches |
+| 28 Dec | Dolakha Simrik Air helicopter crash, 4 killed (27 Dec) | Police via agencies | Only official probe findings |
+| 28 Dec | Draft Election Management Bill 2026: overseas voting (embassy/postal/online) — card + reel + question | Kathmandu Post | Only when tabled in Parliament / passed |
+| 28 Dec (skipped) | Crime: none fresh. House special session: still no outcome | — | — |
