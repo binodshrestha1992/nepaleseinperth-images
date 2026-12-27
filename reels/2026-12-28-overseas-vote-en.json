@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"NEPALIS ABROAD","title":"Could you vote from Perth?","say":"-","say_en":"Could Nepalis in Australia vote in Nepal's elections? A new draft bill says it may be possible."},
+{"type":"checklist","title":"What's proposed","items":["Vote at an embassy","Postal ballot","Online voting"],"say":"-","say_en":"The draft Election Management Bill lists three options: voting at a Nepali embassy, by postal ballot, or online."},
+{"type":"checklist","title":"Who could vote","items":["Nepali citizens abroad","Not if you took another citizenship","Register on an overseas voter list"],"say":"-","say_en":"It would cover Nepali citizens abroad who haven't taken another country's citizenship. You would register on a separate overseas voter list."},
+{"type":"checklist","title":"Where it stands","items":["Draft only, not law","Home Ministry seeking feedback","No start date yet"],"say":"-","say_en":"It's only a draft. The Home Ministry is seeking feedback, and there's no start date yet."},
+{"type":"cta","text":"Would you vote?","note":"Source: The Kathmandu Post. Original graphics.","say":"-","say_en":"Would you vote from Perth? Tell us in the comments."}]}

@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"UPDATE: NRN LICENCE","title":"NRN driving licence service","say":"-","say_en":"Update for non resident Nepalis. Nepal's transport department says its separate N R N driving licence service is due to start today."},
+{"type":"checklist","title":"Available now","items":["NRN category on your licence","New licence when visiting Nepal","Renewal and new categories"],"say":"-","say_en":"Licences will show an N R N category and your N R N citizenship number. When you visit Nepal, you can apply for a new licence, renew, or add a vehicle category."},
+{"type":"checklist","title":"How to apply","items":["EDLVRS website","Choose your province","Use NRN citizenship details"],"say":"-","say_en":"Apply on the E D L V R S website. Choose your province and use your N R N citizenship details."},
+{"type":"checklist","title":"Coming later","items":["Online renewal from abroad","Being tested now","Medical report rules not final"],"say":"-","say_en":"Online renewal from abroad is being tested, but the rules for foreign medical reports are not final yet."},
+{"type":"cta","text":"Share with NRN friends","note":"Source: Department of Transport Management, via The Kathmandu Post. Original graphics.","say":"-","say_en":"Check official updates before you travel, and share this with your N R N friends."}]}
