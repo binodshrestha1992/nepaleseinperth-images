@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"SUPER","title":"Is your boss paying your super?","say":"-","say_en":"Working in Australia? Here's how to check your boss is paying your super."},
+{"type":"counter","value":12,"decimals":0,"suffix":"%","label":"super on top of your wages","say":"-","say_en":"Your employer must pay super of twelve percent on top of your wages. Temporary visa holders get it too."},
+{"type":"checklist","title":"New since July 2026","items":["Paid with every payday","Reaches your fund within 7 business days","Shown on your payslip"],"say":"-","say_en":"Since July twenty twenty six, super has to be paid with every payday, and reach your fund within seven business days."},
+{"type":"checklist","title":"How to check","items":["Your super fund's app","myGov, linked to the ATO","Missing? Ask your boss, then the ATO"],"say":"-","say_en":"Check your super fund's app, or myGov linked to the A T O. If payments are missing, ask your employer first, then contact the A T O."},
+{"type":"cta","text":"Check yours today","note":"Source: ATO. General information only, not financial advice. Original graphics.","say":"-","say_en":"This is general information, not financial advice. Check yours today."}]}

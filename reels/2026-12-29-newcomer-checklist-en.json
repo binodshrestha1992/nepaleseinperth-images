@@ -1,0 +1,6 @@
+{"scenes":[
+{"type":"title","tag":"NEWCOMER TIPS","title":"New to Perth? First-week checklist","say":"-","say_en":"Just arrived in Perth? Here's your first week checklist."},
+{"type":"checklist","title":"Money and work","items":["Apply for a free TFN","Never pay for a TFN","Open a bank account"],"say":"-","say_en":"Apply for a tax file number. It's free from the A T O, so never pay anyone for one. Then open an Australian bank account."},
+{"type":"checklist","title":"Getting set up","items":["Get a SmartRider","Create a myGov account","Check your visa on VEVO"],"say":"-","say_en":"Get a SmartRider card for Transperth, create a myGov account, and check your visa conditions on VEVO."},
+{"type":"checklist","title":"Save these numbers","items":["Emergency: 000","Police, non-urgent: 131 444"],"say":"-","say_en":"And save these numbers. Triple zero for emergencies, and one three one, four four four for police when it's not urgent."},
+{"type":"cta","text":"Share with someone new","note":"Sources: ATO, Transperth, WA Police. General information only. Original graphics.","say":"-","say_en":"Know someone who just arrived? Share this with them."}]}
