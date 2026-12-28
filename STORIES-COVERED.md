@@ -114,3 +114,7 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 28 Dec | Dolakha Simrik Air helicopter crash, 4 killed (27 Dec) | Police via agencies | Only official probe findings |
 | 28 Dec | Draft Election Management Bill 2026: overseas voting (embassy/postal/online) — card + reel + question | Kathmandu Post | Only when tabled in Parliament / passed |
 | 28 Dec (skipped) | Crime: none fresh. House special session: still no outcome | — | — |
+| 29 Dec | Super guarantee check / Payday Super (ATO) | FB reel + carousel, TikTok carousel | evergreen, repeat no sooner than 2 months |
+| 29 Dec | Newcomer first-week checklist (TFN, bank, SmartRider, myGov, VEVO, 000/131 444) | FB carousel + reel, TikTok carousel + reel | evergreen, 2 months |
+| 29 Dec | CRIME: 4 Interpol Red Notice fugitives returned from UAE 27 Dec (2 foreign-job fraud), unnamed | FB card | only charges/verdict update |
+| 29 Dec | Skipped: House session (no outcome), Madhesh CM vote, Lotus Cup camp squad, Kathmandu domestic crime | — | Lotus Cup fixtures OK from 13 Jan |
