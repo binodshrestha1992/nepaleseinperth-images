@@ -274,7 +274,7 @@ function arm(c,S,side,target,o){ // returns actual hand point
 const FY=(s,end,fe)=>880+(fe-880)*s/end;
 function expr(sc,who,t){let cur=EX[sc.expr[0][1]];for(const [at,n] of sc.expr){const u=ss((t-at)/.45);if(u>0)cur=mix(cur,EX[n],u)}return cur}
 function actor(sc,who,t,T){
-  const duo=sc.cast.length>1,i=sc.cast.indexOf(who),end=duo?.9:1.06,fe=duo?1960:1985,u=cl(t/sc.walkEnd);
+  const duo=sc.cast.length>1,i=sc.cast.indexOf(who),end=duo?.9:1.06,fe=duo?1960:1985,u=sc.walkEnd>0?cl(t/sc.walkEnd):1;
   const ue=u<.85?u*1.06:lerp(.901,1,eo((u-.85)/.15));
   const s=sc.type=='outro'?end:1/lerp(1/(duo?.3:.34),1/end,ue),walk=sc.type=='outro'?0:1-ss((t-sc.walkEnd+.35)/.35);
   const xe=duo?(i?228:-228):0,x=540+xe*(s/end)*(1),y=FY(s,end,fe);
