@@ -279,7 +279,7 @@ function actor(sc,who,t,T){
   const s=sc.type=='outro'?end:1/lerp(1/(duo?.3:.34),1/end,ue),walk=sc.type=='outro'?0:1-ss((t-sc.walkEnd+.35)/.35);
   const xe=duo?(i?228:-228):0,x=540+xe*(s/end)*(1),y=FY(s,end,fe);
   const env=JOB.env[who][Math.min(JOB.N-1,Math.round(T*JOB.fps))]||0,seed=who=='man'?0:7;
-  const bt=(T+seed*.37)%3.1,blink=bt<.16?Math.sin(bt/.16*Math.PI):0;
+  const bt=(T+.6+seed*.37)%3.1,blink=bt<.16?Math.sin(bt/.16*Math.PI):0;
   const look=[Math.sin(T*.7+seed)*.35+(duo?(i?-.25:.25):0),Math.sin(T*.9+seed*2)*.2];
   let tilt=Math.sin(T*1.3+seed)*.025+env*.025*Math.sin(T*5),gaze=[0,0];
   if(sc.card){const g=ss((t-sc.pull)/.2)*(1-ss((t-sc.pull-.75)/.3));gaze=[(who==sc.holder?.8:.7*(i?-1:1))*g,.9*g];look[1]+=g*.9;look[0]+=(who==sc.holder?.5:.5)*g;

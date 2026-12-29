@@ -39,7 +39,7 @@ for i,s in enumerate(spec["scenes"]):
         a=say(s["walk"],f"a{i}"); lead=.35 if i else .25
         we=max(2.5,lead+len(a)/SR+.1); pull=we-.05; place(s["walk"],T+lead,a); e=place(s["tell"],T+pull+1.0,b)+.9
     else:  # default: already up close, card coming out from the first frame
-        we=0; pull=-.02 if i else -.4; e=place(s["tell"],T+(.3 if i else .1),b)+.55
+        we=0; pull=-.02 if i else -.72; e=place(s["tell"],T+(.3 if i else .1),b)+.55
     scenes.append({**{k:s[k] for k in("cast","holder","mood","card")},"start":T,"end":e,"walkEnd":we,"pull":pull,"expr":[[0,s["faces"][0]],[pull+.35,s["faces"][1]]]}); T=e
 o=spec["outro"]; x=say(o,"o"); e=place(o,T+.4,x)+1.3
 scenes.append({"type":"outro","cast":["man","woman"],"mood":"good","start":T,"end":e,"walkEnd":1,"expr":[[0,"happy"]]}); T=e
