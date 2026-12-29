@@ -1,0 +1,9 @@
+{"presenter":"man","mood":"good",
+"cards":[
+{"tag":"YOUR SUPER","big":"12%","title":"super on top of your wages","face":"happy","say":"Is your boss paying you this?",
+ "points":[{"text":"Temporary visa holders get it too","say":"Temporary visa? You get it too."},{"text":"Paid with every payday","say":"And it comes every payday."}],"source":"Source: ATO. General information only."},
+{"tag":"HOW TO CHECK","title":"Two ways to look","face":"neutral","say":"So, how do you check?",
+ "points":[{"text":"Open your super fund's app","say":"One. Your super fund's app."},{"text":"Or myGov, linked to the ATO","say":"Two. My guv."}],"source":"Source: ATO. General information only."},
+{"tag":"SUPER MISSING?","title":"Not there? Do this","mood":"warn","face":"worried","say":"Nothing there?",
+ "points":[{"text":"Ask your boss first","say":"Ask your boss first."},{"text":"Not fixed? Tell the ATO","say":"Still not fixed? Tell the tax office."}],"source":"Source: ATO. Not financial advice."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}

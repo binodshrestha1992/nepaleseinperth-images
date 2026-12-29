@@ -336,7 +336,7 @@ function drawScene(sc,k,T){
 function captions(T){for(const q of JOB.caps)if(T>=q.a&&T<q.b){const c=X;c.save();c.font=fnt(56);const L=wrap(c,q.t,900),lh=66,y=1722-(L.length-1)*lh/2,w=Math.max(...L.map(l=>c.measureText(l).width));const u=back((T-q.a)/.18);c.translate(540,1722);c.scale(.85+.15*u,.85+.15*u);c.translate(-540,-1722);
   c.beginPath();c.roundRect(540-w/2-34,y-44,w+68,L.length*lh+22,30);c.fillStyle='#0b1230d9';c.fill();c.textAlign='center';c.textBaseline='middle';c.fillStyle='#fff';L.forEach((l,i)=>c.fillText(l,540,y+i*lh));c.restore();return}}
 function renderFrame(T){
-  X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.clearRect(0,0,W,H);
+  X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.clearRect(0,0,W,H);if(JOB.deck)return drawDeck(T);
   let k=JOB.scenes.findIndex((s,i)=>T<s.end||i==JOB.scenes.length-1);const sc=JOB.scenes[k];drawScene(sc,k,T);
   if(sc.type!='outro'){el(X,980,118,66,66,'#fff');X.drawImage(LOGO,917,55,126,126)}
   captions(T);
@@ -347,5 +347,6 @@ function renderFrame(T){
 window.init=async job=>{JOB=job;await Promise.all(['600 40px B','800 40px B'].map(f=>document.fonts.load(f)).concat(['600 40px BD','800 40px BD'].map(f=>document.fonts.load(f,'न'))));
   LOGO=new Image();LOGO.src=job.logo;await LOGO.decode();
   DHAKA=dhaka('#b3202f',['#1b1b22','#f6c445','#fff3df']);DHAKA2=dhaka('#f3e3c6',['#b3202f','#1b1b22','#e8871e']);
+  if(job.deck){const D=job.deck;for(const m of [...D.cards.map(k=>k.mood),D.endMood])BGS[m]??=makeBG(MOOD[m]);DECK=D.cards.map((k,i)=>deckCard(k,MOOD[k.mood],D.cards.length>1?`${i+1}/${D.cards.length}`:''));return}
   for(const s of job.scenes)BGS[s.mood]??=makeBG(MOOD[s.mood]);CARDS=job.scenes.map(s=>s.card?makeCard(s.card,MOOD[s.mood]):null)};
 window.frame=async(T,q=.93)=>{renderFrame(T);const b=await new Promise(r=>cv.toBlob(r,'image/jpeg',q));const a=new Uint8Array(await b.arrayBuffer());let s='';for(let i=0;i<a.length;i+=32768)s+=String.fromCharCode(...a.subarray(i,i+32768));return btoa(s)};

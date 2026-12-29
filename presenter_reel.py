@@ -17,7 +17,7 @@ stills=sys.argv[sys.argv.index("--stills")+1] if "--stills" in sys.argv else Non
 voice.ensure_voice("en")
 def say(line,n):
     w=f"{tmp}/{n}.wav"; voice.tts(line["say"].replace("Namaste","Numma stay"),w,speaker=SPK[line["who"]],lang="en"); r=f"{tmp}/{n}r.wav"
-    subprocess.run(["ffmpeg","-y","-loglevel","error","-i",w,"-af","silenceremove=start_periods=1:start_threshold=-45dB,loudnorm=I=-16:TP=-2","-ar",str(SR),"-ac","1",r],check=True)
+    subprocess.run(["ffmpeg","-y","-loglevel","error","-i",w,"-af","silenceremove=start_periods=1:start_threshold=-45dB,"+("atempo=0.94," if "cards" in spec else "")+"loudnorm=I=-16:TP=-2","-ar",str(SR),"-ac","1",r],check=True)
     f=wave.open(r); return np.frombuffer(f.readframes(-1),np.int16).astype(np.float32)/32768
 def chunks(s,n=31):  # one-line captions, split evenly inside each sentence
     o=[]
@@ -33,16 +33,38 @@ def place(line,at,x):
     clips.append((line["who"],at,x)); d=len(x)/SR; cs=chunks(line.get("cap",line["say"]) or '-'); tot=sum(len(c)+4 for c in cs); a=at
     for c in cs: b=a+d*(len(c)+4)/tot; line.get('cap')!='' and caps.append({"a":a,"b":b,"t":c}); a=b
     return at+d
-for i,s in enumerate(spec["scenes"]):
-    b=say(s["tell"],f"b{i}")
-    if s.get("walk"):  # walk up first, then take the card out
-        a=say(s["walk"],f"a{i}"); lead=.35 if i else .25
-        we=max(2.5,lead+len(a)/SR+.1); pull=we-.05; place(s["walk"],T+lead,a); e=place(s["tell"],T+pull+1.0,b)+.9
-    else:  # default: already up close, card coming out from the first frame
-        we=0; pull=-.02 if i else -.72; e=place(s["tell"],T+(.3 if i else .1),b)+.55
-    scenes.append({**{k:s[k] for k in("cast","holder","mood","card")},"start":T,"end":e,"walkEnd":we,"pull":pull,"expr":[[0,s["faces"][0]],[pull+.35,s["faces"][1]]]}); T=e
-o=spec["outro"]; x=say(o,"o"); e=place(o,T+.4,x)+1.3
-scenes.append({"type":"outro","cast":["man","woman"],"mood":"good","start":T,"end":e,"walkEnd":1,"expr":[[0,"happy"]]}); T=e
+deck=None; pops=[]; swipes=[]; claps=[]
+if "cards" in spec:  # deck style: one topic, several cards, short spoken points
+    who=spec.get("presenter","man"); K=[]; expr=[]; L=lambda t:{"who":who,"say":t,"cap":""}
+    for i,c in enumerate(spec["cards"]):
+        t_in=T; T+=.15 if i==0 else .8
+        T=place(L(c["say"]),T,say(L(c["say"]),f"h{i}"))+.6; pts=[]
+        for k,p in enumerate(c["points"]):
+            pops.append(T); pts.append({"text":p["text"],"a":T}); T=place(L(p["say"]),T+.1,say(L(p["say"]),f"p{i}{k}"))+.6
+        T+=.35; d=(1 if i%2 else -1)
+        K.append({**{k:c[k] for k in("tag","title","source")},"big":c.get("big"),"cross":c.get("cross",False),"mood":c.get("mood",spec.get("mood","good")),"in":t_in,"dir":d,"points":pts})
+        expr.append([t_in-(0 if i else 9),c.get("face","happy")])
+        K[-1]["out"]=T; T+=.22
+        if i: swipes.append(t_in)
+    for i in range(len(K)): K[i]["outDir"]=-K[i+1]["dir"] if i+1<len(K) else -1
+    o=spec["outro"]; swipes.append(K[-1]["out"]); dust=T+.25; claps=[dust+q/5.2 for q in range(7)]; T=dust+.1
+    if o.get("dust_say"): T=place(L(o["dust_say"]),T,say(L(o["dust_say"]),"du"))
+    ask=max(dust+1.35,T+.1); pops.append(ask); T=place(L(o["say"]),ask+.15,say(L(o["say"]),"o"))+1.2
+    expr+=[[dust-.2,"happy"],[ask,"excited"]]
+    deck={"presenter":who,"cards":K,"dust":dust,"ask":ask,"expr":expr,"endMood":"good","outro":{"title":o.get("title"),"joke":o.get("joke")}}
+    ms=[k["mood"] for k in K]+["good"]; st=[k["in"] for k in K]+[dust-.2]
+    scenes=[{"start":st[i],"end":(st+[T])[i+1],"mood":ms[i]} for i in range(len(ms))]
+else:
+    for i,s in enumerate(spec["scenes"]):
+        b=say(s["tell"],f"b{i}")
+        if s.get("walk"):  # walk up first, then take the card out
+            a=say(s["walk"],f"a{i}"); lead=.35 if i else .25
+            we=max(2.5,lead+len(a)/SR+.1); pull=we-.05; place(s["walk"],T+lead,a); e=place(s["tell"],T+pull+1.0,b)+.9
+        else:  # default: already up close, card coming out from the first frame
+            we=0; pull=-.02 if i else -.72; e=place(s["tell"],T+(.3 if i else .1),b)+.55
+        scenes.append({**{k:s[k] for k in("cast","holder","mood","card")},"start":T,"end":e,"walkEnd":we,"pull":pull,"expr":[[0,s["faces"][0]],[pull+.35,s["faces"][1]]]}); T=e
+    o=spec["outro"]; x=say(o,"o"); e=place(o,T+.4,x)+1.3
+    scenes.append({"type":"outro","cast":["man","woman"],"mood":"good","start":T,"end":e,"walkEnd":1,"expr":[[0,"happy"]]}); T=e
 N=int(T*FPS); L=int(T*SR)+SR
 # mouth envelopes
 env={}; vo=np.zeros(L,np.float32)
@@ -77,13 +99,16 @@ for s in scenes:
             t0=np.arange(int(.09*SR))/SR; add(fx,s["start"]+q,(np.sin(2*np.pi*80*t0)+rng.normal(0,.35,len(t0)))*np.exp(-t0*55),.05+.13*q/s["walkEnd"]); q+=.5/1.02
         d=int(.55*SR); wn=np.convolve(rng.normal(0,1,d),np.ones(9)/9,"same")*np.sin(np.linspace(0,np.pi,d))**2; add(fx,s["start"]+s["pull"]+.62,wn,.22)
         for z,f in enumerate((523,659,784) if s["mood"]!="warn" else (311,233)): add(fx,s["start"]+s["pull"]+1.2+z*.09,tone(f*1.0,.7,6),.13)
-for s in scenes[1:]:
+for t in pops: add(fx,t-.05,tone(740,.35,14),.16); add(fx,t+.03,tone(988,.4,12),.12)
+for t in claps: d=int(.12*SR); add(fx,t,rng.normal(0,1,d)*np.exp(-np.arange(d)/SR*60),.22)
+for t in swipes: d=int(.5*SR); add(fx,t-.1,np.convolve(rng.normal(0,1,d),np.ones(10)/10,"same")*np.sin(np.linspace(0,np.pi,d))**2,.3)
+for s in ([] if deck else scenes[1:]):
     d=int(.5*SR); add(fx,s["start"]-.25,np.convolve(rng.normal(0,1,d),np.ones(16)/16,"same")*np.sin(np.linspace(0,np.pi,d))**2,.25)
 duck=np.convolve(np.abs(vo),np.ones(4410)/4410,"same"); duck=1-.55*np.clip(duck/.05,0,1)
 mixd=vo*.95+mu*duck*.8+fx*.8; mixd=np.tanh(mixd[:int(N/FPS*SR)]*1.05); mixd[-SR//2:]*=np.linspace(1,0,SR//2)
 w=wave.open(f"{tmp}/mix.wav","wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mixd,-1,1)*32000).astype(np.int16).tobytes()); w.close()
-job={"fps":FPS,"N":N,"scenes":scenes,"env":env,"caps":caps,"logo":"data:image/png;base64,"+base64.b64encode(open(f"{HERE}/logo.png","rb").read()).decode()}
-json.dump(job,open(f"{tmp}/job.json","w")); print("seconds",round(T,1),[(round(s["start"],2),round(s.get("pull",0),2)) for s in scenes],flush=True)
+job={"deck":deck,"fps":FPS,"N":N,"scenes":scenes,"env":env,"caps":caps,"logo":"data:image/png;base64,"+base64.b64encode(open(f"{HERE}/logo.png","rb").read()).decode()}
+json.dump(job,open(f"{tmp}/job.json","w")); print("seconds",round(T,1),[(round(k["in"],2),[round(p["a"],2) for p in k["points"]],round(k["out"],2)) for k in deck["cards"]]+[round(deck["dust"],2),round(deck["ask"],2)] if deck else [(round(s["start"],2),round(s.get("pull",0),2)) for s in scenes],flush=True)
 fr=out+"_stills" if stills else f"{tmp}/f"
 subprocess.run(["node",f"{HERE}/presenter/render.js",f"{tmp}/job.json",fr]+([stills] if stills else []),check=True)
 if not stills:
