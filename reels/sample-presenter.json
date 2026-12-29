@@ -1,0 +1,14 @@
+{"scenes":[
+{"cast":["man"],"holder":"man","mood":"good","faces":["neutral","happy"],
+ "walk":{"who":"man","say":"Namaste, Perth! I have good news for workers.","cap":"Namaste, Perth! I have good news for workers."},
+ "tell":{"who":"man","say":"Your boss must pay super of twelve percent, on top of your wages. Temporary visa holders get it too. And now, it has to be paid with every payday.","cap":"Your boss must pay 12% super on top of your wages. Temporary visa holders get it too. And now, it has to be paid with every payday."},
+ "card":{"tag":"GOOD NEWS","big":"12%","title":"super on top of your wages","points":["Temporary visa holders too","Paid with every payday"],"source":"Source: ATO. General information only."}},
+{"cast":["woman"],"holder":"woman","mood":"warn","faces":["worried","stern"],
+ "walk":{"who":"woman","say":"But please, be careful with this one."},
+ "tell":{"who":"woman","say":"If a job asks you to pay a fee first, stop. It could be a scam. Never send money, and never let anyone use your bank account."},
+ "card":{"tag":"SCAM ALERT","title":"Asked to pay to get a job? Stop!","cross":true,"points":["Don't send any money","Don't lend your bank account"],"source":"Source: Scamwatch (ACCC). General information only."}},
+{"cast":["man","woman"],"holder":"woman","mood":"proud","faces":["happy","excited"],
+ "walk":{"who":"man","say":"And this one makes all of us proud!"},
+ "tell":{"who":"woman","say":"Nepal is co-hosting the Under nineteen Women's T twenty World Cup, from the twenty first of January. And entry is free!","cap":"Nepal is co-hosting the U19 Women's T20 World Cup from 21 January. And entry is free!"},
+ "card":{"tag":"PROUD MOMENT","title":"Nepal co-hosts the U19 Women's T20 World Cup","points":["Starts 21 January 2027","Kirtipur and Mulpani, free entry"],"source":"Source: The Kathmandu Post"}}],
+"outro":{"who":"woman","say":"Follow Nepalese in Perth for daily news. Namaste!","cap":""}}
