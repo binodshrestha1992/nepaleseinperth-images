@@ -118,3 +118,8 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 29 Dec | Newcomer first-week checklist (TFN, bank, SmartRider, myGov, VEVO, 000/131 444) | FB carousel + reel, TikTok carousel + reel | evergreen, 2 months |
 | 29 Dec | CRIME: 4 Interpol Red Notice fugitives returned from UAE 27 Dec (2 foreign-job fraud), unnamed | FB card | only charges/verdict update |
 | 29 Dec | Skipped: House session (no outcome), Madhesh CM vote, Lotus Cup camp squad, Kathmandu domestic crime | — | Lotus Cup fixtures OK from 13 Jan |
+| 30 Dec | Paying for visa sponsorship / sponsored job / cashback is illegal; report to Home Affairs — presenter reel + carousel | Fair Work Ombudsman | Evergreen; 2 months |
+| 30 Dec | Visa holders' work rights (same rights, can still claim pay after breaching hours, contacting FWO won't cancel visa, TIS 131 450) — presenter reel + TikTok carousel | Fair Work Ombudsman | Evergreen; 2 months |
+| 30 Dec | EU keeps ban on all Nepali airlines (13th year, Air Safety List 10 Dec) | Kathmandu Post | Only if ban lifted / CAAN split passed |
+| 30 Dec | REALITY ep 1: easy money abroad? (Binod's story) — reel FB + TikTok | Community | Series continues weekly, new angles |
+| 30 Dec (skipped) | 485 and ART topics: official pages not reachable to verify today; CAAN mapping, Kalapani, House 4 Jan session, NEPSE, judiciary probe. Crime: none fresh | — | Retry 485/ART when sources verifiable |
