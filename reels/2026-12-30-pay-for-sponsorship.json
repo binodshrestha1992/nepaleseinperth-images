@@ -1,0 +1,9 @@
+{"presenter":"woman","mood":"warn",
+"cards":[
+{"tag":"STOP!","title":"Asked to pay for sponsorship?","face":"stern","say":"Stop! Someone wants money?",
+ "points":[{"text":"Paying for visa sponsorship is illegal","say":"That's illegal.","cross":true},{"text":"Paying for a sponsored job is illegal too","say":"For a sponsored job, too.","cross":true}],"source":"Source: Fair Work Ombudsman. Not migration advice."},
+{"tag":"WATCH OUT","title":"Cashback schemes too","face":"worried","say":"And watch out for this.",
+ "points":[{"text":"Paying back part of your wages = illegal","say":"Paying wages back? Illegal.","cross":true},{"text":"Your boss can't cancel your visa","say":"Your boss can't cancel your visa."}],"source":"Source: Fair Work Ombudsman. General information only."},
+{"tag":"WHAT TO DO","title":"Report it","mood":"good","face":"neutral","say":"So, what can you do?",
+ "points":[{"text":"Report it to Home Affairs","say":"Report it to Home Affairs."},{"text":"Pay problems: 13 13 94","say":"Pay problems? Call Fair Work."}],"source":"Source: Fair Work Ombudsman. Not migration advice."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}

@@ -1,0 +1,11 @@
+{"presenter":"woman","mood":"warn",
+"cards":[
+{"tag":"NEPAL THINKS","title":"Life abroad is easy money!","mood":"good","face":"excited","say":"Back home, they think it's easy money!",
+ "points":[{"text":"Such a big salary!","say":"Such a big salary!"},{"text":"Now count it in Nepali rupees","say":"Count it in rupees. Wow!"}],"source":"Community story. Everyone's experience is different."},
+{"tag":"THE REALITY","title":"We work day and night","face":"worried","say":"But the reality?",
+ "points":[{"text":"Long shifts, little sleep","say":"Long shifts. Little sleep."},{"text":"Everything is expensive here","say":"And everything is expensive."}],"source":"Community story. Everyone's experience is different."},
+{"tag":"THE BILLS","title":"They see the salary, not this","face":"worried","say":"They only see the salary. Not this.",
+ "points":[{"text":"Rent, food and transport","say":"Rent. Food. Transport."},{"text":"Uni fees, visa, health cover","say":"Fees. Visa. Insurance."},{"text":"Then see what is left","say":"Now, what's left?"}],"source":"Community story. Everyone's experience is different."},
+{"tag":"SO PLEASE","title":"Ask how we are, not how much","mood":"proud","face":"happy","say":"So next time you call,",
+ "points":[{"text":"Ask \"Are you okay?\" first","say":"Ask, are you okay?"},{"text":"Be proud of every small step","say":"And be proud of every small step."}],"source":"Community story. Everyone's experience is different."}],
+"outro":{"dust_say":"That's the truth!","say":"What do people back home ask you? Follow for more.","title":"Follow for more!","joke":"What do people back home ask you? 👇"}}

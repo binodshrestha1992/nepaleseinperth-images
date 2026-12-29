@@ -1,0 +1,9 @@
+{"presenter":"man","mood":"good",
+"cards":[
+{"tag":"ON A VISA?","title":"Same work rights as everyone","face":"happy","say":"On a visa? Good news.",
+ "points":[{"text":"Same workplace rights as all employees","say":"Same rights as everyone."},{"text":"At least the minimum pay for your job","say":"At least minimum pay."}],"source":"Source: Fair Work Ombudsman. General information only."},
+{"tag":"OVER YOUR HOURS?","title":"You can still get help","face":"neutral","say":"Broke a visa condition?",
+ "points":[{"text":"You can still ask Fair Work for your pay","say":"You can still get your pay."},{"text":"Contacting Fair Work won't cancel your visa","say":"Calling them won't cancel your visa."}],"source":"Source: Fair Work Ombudsman. Not migration advice."},
+{"tag":"GET HELP","title":"Free help, any language","face":"happy","say":"Need help?",
+ "points":[{"text":"Fair Work Infoline: 13 13 94","say":"Call Fair Work."},{"text":"Interpreter: 131 450, ask for Fair Work","say":"Need an interpreter? It's free."}],"source":"Source: Fair Work Ombudsman. General information only."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}
