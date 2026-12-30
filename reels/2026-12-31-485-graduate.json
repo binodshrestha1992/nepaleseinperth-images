@@ -1,0 +1,9 @@
+{"presenter":"man","mood":"good",
+"cards":[
+{"tag":"485 VISA","title":"Just graduated? Stay and work","face":"happy","say":"Just finished your degree?",
+ "points":[{"text":"Live and work here, usually 2 to 3 years","say":"Stay and work. Two to three years."},{"text":"Apply in Australia, within 6 months","say":"Apply within six months."}],"source":"Source: Home Affairs. Not migration advice."},
+{"tag":"CHECK THESE","title":"Main requirements","face":"neutral","say":"First, check these.",
+ "points":[{"text":"Aged 35 or under (some exceptions)","say":"Your age."},{"text":"Held a Student visa in the last 6 months","say":"Your student visa."},{"text":"Recent degree from a CRICOS course","say":"And your degree."}],"source":"Source: Home Affairs. Not migration advice."},
+{"tag":"GET READY","title":"Have these when you apply","face":"neutral","say":"Then get these ready.",
+ "points":[{"text":"English test from the last 12 months","say":"English test."},{"text":"Health insurance and AFP police check","say":"Insurance. Police check."},{"text":"Cost from AUD 5,750 plus onshore charge","say":"And the fees."}],"source":"Source: Home Affairs. Not migration advice."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}

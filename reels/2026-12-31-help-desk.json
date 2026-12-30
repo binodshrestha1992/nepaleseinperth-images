@@ -1,0 +1,9 @@
+{"presenter":"man","mood":"good",
+"cards":[
+{"tag":"HELP DESK","title":"Free help in Perth: save these","face":"neutral","say":"Save these numbers.",
+ "points":[{"text":"Emergency: 000","say":"Emergency."},{"text":"Police, not urgent: 131 444","say":"Police, not urgent."}],"source":"Source: WA Police. General information only."},
+{"tag":"WORK & LANGUAGE","title":"Help at work, in your language","face":"happy","say":"Problems at work?",
+ "points":[{"text":"Fair Work: 13 13 94","say":"Call Fair Work."},{"text":"Free interpreter: 131 450","say":"Free interpreter."}],"source":"Source: Fair Work Ombudsman. General information only."},
+{"tag":"FEELING LOW?","title":"You are not alone","face":"neutral","say":"Feeling low?",
+ "points":[{"text":"Lifeline, 24/7: 13 11 14","say":"Lifeline. Any time."},{"text":"Talk to a friend or your uni support","say":"Talk to someone."}],"source":"Source: Lifeline Australia. General information only."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}

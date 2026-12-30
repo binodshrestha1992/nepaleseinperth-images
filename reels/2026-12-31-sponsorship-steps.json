@@ -1,0 +1,9 @@
+{"presenter":"woman","mood":"good",
+"cards":[
+{"tag":"SPONSORSHIP","title":"How employer sponsorship works","face":"happy","say":"How does sponsorship work?",
+ "points":[{"text":"For jobs no skilled Australian can fill","say":"For jobs they can't fill locally."},{"text":"Three steps, in this order","say":"Three steps."}],"source":"Source: Home Affairs. Not migration advice."},
+{"tag":"THE 3 STEPS","title":"Sponsor, nominate, apply","face":"neutral","say":"Here they are.",
+ "points":[{"text":"Employer becomes an approved sponsor","say":"One. Your boss gets approved."},{"text":"Your job is nominated","say":"Two. They nominate your job."},{"text":"You apply for the visa","say":"Three. You apply."}],"source":"Source: Home Affairs. Not migration advice."},
+{"tag":"STAY SAFE","title":"Never pay for sponsorship","mood":"warn","face":"stern","say":"And remember.",
+ "points":[{"text":"Paying for it is illegal","say":"Paying is illegal.","cross":true},{"text":"Personal advice: a registered agent","say":"Ask a registered agent."}],"source":"Sources: Home Affairs, Fair Work. Not migration advice."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}
