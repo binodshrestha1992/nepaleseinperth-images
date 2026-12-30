@@ -123,3 +123,8 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 30 Dec | EU keeps ban on all Nepali airlines (13th year, Air Safety List 10 Dec) | Kathmandu Post | Only if ban lifted / CAAN split passed |
 | 30 Dec | REALITY ep 1: easy money abroad? (Binod's story) — reel FB + TikTok | Community | Series continues weekly, new angles |
 | 30 Dec (skipped) | 485 and ART topics: official pages not reachable to verify today; CAAN mapping, Kalapani, House 4 Jan session, NEPSE, judiciary probe. Crime: none fresh | — | Retry 485/ART when sources verifiable |
+| 31 Dec | 485 Temporary Graduate visa basics (age, timing, documents, cost from AUD 5,750 + onshore charge) — presenter reel + carousel FB/TikTok | Home Affairs (checked 30 Dec) | Evergreen; 2 months; other 485 angles (second stream, family rules 13 Nov) OK |
+| 31 Dec | Employer sponsorship 3 steps (sponsor, nominate, apply) — presenter reel + TikTok carousel | Home Affairs 482 page, Fair Work | Evergreen; 2 months |
+| 31 Dec | HELP DESK #1 (000, 131 444, Fair Work, TIS 131 450, Lifeline 13 11 14) — presenter reel | WA Police, FWO, Lifeline | Weekly Thursday; vary services |
+| 31 Dec | Nepal tax relief schemes end 14 Jan; enforcement from 15 Jan | OnlineKhabar | Only new announcements |
+| 31 Dec (skipped) | NEPSE ownership hold, Sajha Yatayat, Congress tickets; crime: none fresh | — | — |
