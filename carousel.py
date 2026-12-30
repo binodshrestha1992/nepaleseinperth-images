@@ -59,12 +59,22 @@ for it in json.load(open(src)):
     # final slide
     im,d,a=frame(it,n,n)
     ft=ImageFont.truetype(B,80); y=300
-    for l in ["Found this useful?"]: d.text((540-d.textlength(l,font=ft)/2,y),l,font=ft,fill=DARK); y+=110
+    ask=it.get("ask")  # growth rule 30 Dec: "Save this" + one easy comment question
+    if ask: y=230
+    for l in (["Save this for later"] if ask else ["Found this useful?"]): d.text((540-d.textlength(l,font=ft)/2,y),l,font=ft,fill=DARK); y+=110
     fs=ImageFont.truetype(R,48)
-    for l in ["Share it with friends and follow","NepaleseInPerth for daily updates"]:
-        d.text((540-d.textlength(l,font=fs)/2,y),l,font=fs,fill=GREY); y+=66
+    if ask:
+        fq=ImageFont.truetype(B,50)
+        for l in wrapw(d,ask,fq,860): d.text((540-d.textlength(l,font=fq)/2,y),l,font=fq,fill=a); y+=66
+        y+=10
+        for l in ["Tell us in the comments","Follow NepaleseInPerth for more"]:
+            d.text((540-d.textlength(l,font=fs)/2,y),l,font=fs,fill=GREY); y+=66
+    else:
+        for l in ["Share it with friends and follow","NepaleseInPerth for daily updates"]:
+            d.text((540-d.textlength(l,font=fs)/2,y),l,font=fs,fill=GREY); y+=66
+    btn="Save + Follow" if ask else "Follow + Share"
     d.rounded_rectangle([300,y+40,780,y+140],radius=50,fill=RED); fb=ImageFont.truetype(B,46)
-    d.text((540-d.textlength("Follow + Share",font=fb)/2,y+64),"Follow + Share",font=fb,fill="white")
+    d.text((540-d.textlength(btn,font=fb)/2,y+64),btn,font=fb,fill="white")
     if it.get("source"):
         fsrc=ImageFont.truetype(R,32); l="Source: "+it["source"]
         for ln in wrapw(d,l,fsrc,880): d.text((540-d.textlength(ln,font=fsrc)/2,y+200),ln,font=fsrc,fill=GREY); y+=42
