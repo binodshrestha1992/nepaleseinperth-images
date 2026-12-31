@@ -128,3 +128,7 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 31 Dec | HELP DESK #1 (000, 131 444, Fair Work, TIS 131 450, Lifeline 13 11 14) — presenter reel | WA Police, FWO, Lifeline | Weekly Thursday; vary services |
 | 31 Dec | Nepal tax relief schemes end 14 Jan; enforcement from 15 Jan | OnlineKhabar | Only new announcements |
 | 31 Dec (skipped) | NEPSE ownership hold, Sajha Yatayat, Congress tickets; crime: none fresh | — | — |
+| 2027-01-01 | Working on a public holiday: can ask if reasonable, can refuse on reasonable grounds, base pay, penalty rates per award (Fair Work) | reel + carousel |
+| 2027-01-01 | Student visa conditions: enrolment/CoE, OSHC whole stay, 48 h/fortnight, course gaps 2/4 months (Home Affairs) | reel + carousel |
+| 2027-01-01 | Payslips: within 1 working day, even cash; ask, 7 days, then Fair Work; Record My Hours (Fair Work) | reel + carousel |
+| 2027-01-01 | Happy New Year 2027 greeting; skipped Nepal year review, India power import, CIAA charges, NEPSE; no crime | card |
