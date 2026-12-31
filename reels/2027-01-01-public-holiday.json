@@ -1,0 +1,9 @@
+{"presenter":"woman","mood":"good",
+"cards":[
+{"tag":"PUBLIC HOLIDAY","title":"Asked to work today?","face":"neutral","say":"Asked to work on a public holiday?",
+ "points":[{"text":"Your boss can ask, if it's reasonable","say":"They can ask."},{"text":"You can refuse on reasonable grounds","say":"But you can say no, for good reasons."}],"source":"Source: Fair Work Ombudsman. General information only."},
+{"tag":"YOUR PAY","title":"What about pay?","face":"happy","say":"And your pay?",
+ "points":[{"text":"Full-time and rostered off? Base pay","say":"Day off? Still paid."},{"text":"Penalty rates depend on your award","say":"Penalty rates? Check your award."}],"source":"Source: Fair Work Ombudsman. General information only."},
+{"tag":"CHECK IT","title":"Not sure? Check","face":"neutral","say":"Not sure?",
+ "points":[{"text":"Read your award or agreement","say":"Check your award."},{"text":"Fair Work: 13 13 94","say":"Or call Fair Work."}],"source":"Source: Fair Work Ombudsman. General information only."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}

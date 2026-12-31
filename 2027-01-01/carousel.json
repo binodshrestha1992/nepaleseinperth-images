@@ -1,0 +1,12 @@
+[{"id":"01","cat":"STUDENT VISA","theme":"aus","source":"Home Affairs (checked 31 Dec). General information only, not migration advice","ask":"Which course are you studying?","slides":[
+ {"title":"1. Stay enrolled","points":["Keep a valid Confirmation of Enrolment (CoE)","A CoE stops being valid if it's cancelled or the course ends"]},
+ {"title":"2. Keep health cover","points":["Hold OSHC for your whole stay","No gaps between old and new cover"]},
+ {"title":"3. Work limits","points":["Up to 48 hours a fortnight when your course is in session","Check your own conditions on VEVO"]},
+ {"title":"4. Mind course gaps","points":["Start your next course at the first intake","Gaps usually no more than 2 months in the teaching year","Or 4 months between academic years"]},
+ {"title":"Not sure?","points":["Ask your education provider","Personal advice: a registered migration agent"]}]},
+ {"id":"02","cat":"YOUR PAY","theme":"aus","source":"Fair Work Ombudsman. General information only","ask":"Do you get your payslip on time?","slides":[
+ {"title":"Payslips","points":["Due within 1 working day of payday","Paper or electronic, even if you're paid cash"]},
+ {"title":"No payslip?","points":["Ask your boss first","Give them at least 7 days","Still nothing? Fair Work: 13 13 94"]},
+ {"title":"Public holidays","points":["Your boss can ask you to work if it's reasonable","You can refuse on reasonable grounds"]},
+ {"title":"Holiday pay","points":["Full-time and rostered off: base pay for usual hours","Penalty rates depend on your award or agreement"]},
+ {"title":"Protect yourself","points":["Write down your hours every shift","Free app: Record My Hours","Free interpreter: 131 450"]}]}]

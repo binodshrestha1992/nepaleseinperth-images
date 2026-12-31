@@ -1,0 +1,9 @@
+{"presenter":"woman","mood":"good",
+"cards":[
+{"tag":"PAYSLIPS","title":"No payslip? That's not OK","face":"stern","mood":"warn","say":"No payslip from your boss?",
+ "points":[{"text":"Due within 1 working day of payday","say":"It's due within one day."},{"text":"Paper or email, even if paid in cash","say":"Even if you're paid cash."}],"source":"Source: Fair Work Ombudsman. General information only."},
+{"tag":"WHAT TO DO","title":"Fix it in 3 steps","face":"neutral","say":"Here's what to do.",
+ "points":[{"text":"Ask your boss for your payslips","say":"Ask first."},{"text":"Give them at least 7 days","say":"Give them a week."},{"text":"Still nothing? Fair Work: 13 13 94","say":"Then call Fair Work."}],"source":"Source: Fair Work Ombudsman. General information only."},
+{"tag":"TIP","title":"Keep your own record","face":"happy","say":"Top tip!",
+ "points":[{"text":"Write down your hours every shift","say":"Write down your hours."},{"text":"Free app: Record My Hours","say":"Or use the free app."}],"source":"Source: Fair Work Ombudsman. General information only."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}

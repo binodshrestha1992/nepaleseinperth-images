@@ -1,0 +1,9 @@
+{"presenter":"man","mood":"good",
+"cards":[
+{"tag":"STUDENT VISA","title":"4 things to keep right","face":"neutral","say":"On a student visa? Keep these right.",
+ "points":[{"text":"Stay enrolled, with a valid CoE","say":"Stay enrolled."},{"text":"Keep your OSHC until you leave","say":"Keep your health cover."}],"source":"Source: Home Affairs. Not migration advice."},
+{"tag":"WORK & BREAKS","title":"Work and course gaps","face":"neutral","say":"Work and breaks.",
+ "points":[{"text":"Up to 48 hours a fortnight in session","say":"Forty eight hours a fortnight."},{"text":"Keep gaps between courses short","say":"Keep course gaps short."}],"source":"Source: Home Affairs. Not migration advice."},
+{"tag":"NOT SURE?","title":"Check before you act","mood":"warn","face":"worried","say":"Not sure?",
+ "points":[{"text":"Check your visa conditions on VEVO","say":"Check VEVO."},{"text":"Talk to your provider or a registered agent","say":"Ask your provider."}],"source":"Source: Home Affairs. Not migration advice."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}
