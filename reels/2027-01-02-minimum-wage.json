@@ -1,0 +1,9 @@
+{"presenter":"man","mood":"good",
+"cards":[
+{"tag":"MINIMUM WAGE","title":"Paid less than $26.44?","face":"stern","mood":"warn","say":"Earning less than twenty six forty four an hour?",
+ "points":[{"text":"Adult minimum: $26.44 an hour","say":"That's the adult minimum."},{"text":"Casual minimum: $33.05 an hour","say":"Casuals get more."}],"source":"Source: Fair Work Ombudsman, rates from 1 July 2026."},
+{"tag":"GOOD TO KNOW","title":"Your visa doesn't matter","face":"neutral","say":"Good to know.",
+ "points":[{"text":"Same minimum for every worker","say":"Same rules for everyone."},{"text":"Your award may pay even more","say":"Your award may pay more."}],"source":"Source: Fair Work Ombudsman. General information only."},
+{"tag":"UNDERPAID?","title":"Check and get help","face":"happy","say":"Think you're underpaid?",
+ "points":[{"text":"Use the Fair Work pay calculator","say":"Check the calculator."},{"text":"Fair Work: 13 13 94","say":"Or call Fair Work."}],"source":"Source: Fair Work Ombudsman. General information only."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}

@@ -1,0 +1,12 @@
+[{"id":"01","cat":"MINIMUM WAGE","theme":"aus","source":"Fair Work Ombudsman, rates from 1 July 2026. General information only","ask":"What kind of work do you do?","slides":[
+ {"title":"The adult minimum","points":["$26.44 an hour","$1,004.90 for a 38-hour week"]},
+ {"title":"Casual workers","points":["At least $33.05 an hour","That includes the 25% casual loading"]},
+ {"title":"Visa doesn't change it","points":["Students, 485, sponsored, everyone","Same minimum wage rules apply"]},
+ {"title":"Your award may pay more","points":["Most jobs have an award","Award rates can be higher than the minimum"]},
+ {"title":"Think you're underpaid?","points":["Check with the Fair Work pay calculator","Fair Work: 13 13 94","Free interpreter: 131 450"]}]},
+ {"id":"02","cat":"SKILLED VISA","theme":"aus","source":"Home Affairs, DEWR. General information only, not migration advice","ask":"What is your occupation?","slides":[
+ {"title":"What is it?","points":["A check that your skills match your job","Many skilled visas need one"]},
+ {"title":"Who does it?","points":["39 approved assessing authorities","Each covers different occupations"]},
+ {"title":"Some examples","points":["TRA: trades, including cooks and chefs","ANMAC: nurses and midwives","ACS: IT jobs  |  VETASSESS: many others"]},
+ {"title":"Find your assessor","points":["Search your occupation on the Home Affairs skilled occupation list","It shows the assessing authority"]},
+ {"title":"Before you apply","points":["Each authority sets its own fees and times","Read their rules and document list","Personal advice: a registered migration agent"]}]}]

@@ -1,0 +1,9 @@
+{"presenter":"man","mood":"warn",
+"cards":[
+{"tag":"CASH JOB?","title":"Paid cash? Read this","face":"worried","say":"Getting paid in cash?",
+ "points":[{"text":"Cash pay is legal","say":"Cash itself is legal."},{"text":"But you must declare it at tax time","say":"But declare it at tax time."}],"source":"Source: ATO. General information only, not tax advice."},
+{"tag":"CHECK THESE","title":"Check every cash job","face":"stern","say":"Check these.",
+ "points":[{"text":"You still get a payslip","say":"Ask for a payslip."},{"text":"Tax taken out and super paid","say":"Tax and super too."},{"text":"At least the minimum wage","say":"And proper pay."}],"source":"Source: ATO, Fair Work. General information only."},
+{"tag":"WHY IT MATTERS","title":"Avoid a big tax bill","face":"neutral","say":"Why?",
+ "points":[{"text":"No tax taken = bill later","say":"Or a big bill later."},{"text":"Check your super on myGov","say":"Check super on myGov."}],"source":"Source: ATO. General information only, not tax advice."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}

@@ -1,0 +1,9 @@
+{"presenter":"woman","mood":"good",
+"cards":[
+{"tag":"SKILLED VISA","title":"Step 1: skills assessment","face":"neutral","say":"Planning a skilled visa? Start here.",
+ "points":[{"text":"Proves your skills match your job","say":"It checks your skills."},{"text":"Needed for many skilled visas","say":"Many visas need it."}],"source":"Source: Home Affairs, DEWR. Not migration advice."},
+{"tag":"WHO DOES IT?","title":"Your job, your assessor","face":"happy","say":"Who does it?",
+ "points":[{"text":"39 approved assessing authorities","say":"There are thirty nine."},{"text":"e.g. TRA for trades, ANMAC for nurses","say":"Each job has its own."}],"source":"Source: DEWR. Not migration advice."},
+{"tag":"HOW TO START","title":"Find yours first","face":"neutral","say":"How to start?",
+ "points":[{"text":"Search your job on Home Affairs list","say":"Search the occupation list."},{"text":"Each sets its own fees and times","say":"Check fees and timing."}],"source":"Source: Home Affairs, DEWR. Not migration advice."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}
