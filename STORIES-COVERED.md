@@ -133,3 +133,8 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 1 Jan | Payslips (within 1 working day, even cash; ask, 7 days, then Fair Work; Record My Hours) — presenter reel + carousel | Fair Work Ombudsman | Evergreen; 2 months |
 | 1 Jan | Happy New Year 2027 greeting card | — | — |
 | 1 Jan (skipped) | Nepal year review (political), India power import, CIAA charges, NEPSE; crime: none fresh | — | — |
+| 1 Jan | Masterpiece Gifts launch (Binod's own business): tour slides + tour video, Nepali and English, FB + TikTok, posted 5:25-5:35 PM | masterpiecegifts.com; captions doc "Masterpiece Gifts launch posts" | Do not repeat the tour; other subjects in the set only if Binod asks. Hero book part was cut (not open to customers) |
+| 2 Jan | National minimum wage $26.44/h ($1,004.90/wk), casual $33.05; same for every visa; award may pay more — presenter reel + carousel FB/TikTok | Fair Work Ombudsman (1 Jul 2026 release) | Evergreen until next July rise; 2 months |
+| 2 Jan | Skills assessment basics (39 assessing authorities; TRA/ANMAC/ACS/VETASSESS examples; find yours on Home Affairs list) — presenter reel + carousel FB/TikTok | DEWR, Home Affairs | Evergreen; other angles (specific occupations) OK |
+| 2 Jan | Paid in cash: legal, declare it, check payslip/tax/super/minimum wage — presenter reel FB/TikTok | ATO, Fair Work | Evergreen; 2 months |
+| 2 Jan (skipped) | Nepal: no strong fresh story checked; crime: none fresh | — | — |
