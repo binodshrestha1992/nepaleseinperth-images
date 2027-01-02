@@ -1,0 +1,9 @@
+{"presenter":"woman","mood":"warn",
+"cards":[
+{"tag":"TWO JOBS?","title":"Two jobs? Avoid a tax bill","face":"worried","say":"Got two jobs?",
+ "points":[{"text":"Tax-free threshold: first $18,200","say":"The first eighteen thousand is tax free."},{"text":"Usually claim it from one job only","say":"Claim it from one job only."}],"source":"Source: ATO. General information only, not tax advice."},
+{"tag":"WHICH JOB?","title":"Pick the right one","face":"neutral","say":"Which one?",
+ "points":[{"text":"Usually the job that pays most","say":"Usually the biggest payer."},{"text":"Choose on your TFN declaration","say":"Tick it on the form."}],"source":"Source: ATO. General information only, not tax advice."},
+{"tag":"WHY IT MATTERS","title":"Claim both = bill later","face":"stern","say":"Why?",
+ "points":[{"text":"Too little tax taken out","say":"Too little tax is taken."},{"text":"You may owe tax at tax time","say":"Then you owe money."}],"source":"Source: ATO. General information only, not tax advice."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}

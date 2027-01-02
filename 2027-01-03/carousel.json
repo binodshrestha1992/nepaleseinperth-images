@@ -1,0 +1,12 @@
+[{"id":"01","cat":"TAX","theme":"aus","source":"ATO. General information only, not tax advice","ask":"How many jobs do you have?","slides":[
+ {"title":"The tax-free threshold","points":["The first $18,200 you earn in a year is tax free","It's claimed through your employer"]},
+ {"title":"Two or more jobs?","points":["Usually claim it from one payer only","Normally the one that pays you the most"]},
+ {"title":"How to choose","points":["Tick yes or no on each TFN declaration","New job? Fill in a new declaration"]},
+ {"title":"If you claim it twice","points":["Too little tax may be taken out","You could get a tax bill at tax time"]},
+ {"title":"Earning under $18,200 in total?","points":["Different rules can apply","Check the ATO tax-free threshold page","Free help: ATO 13 28 61"]}]},
+ {"id":"02","cat":"SPONSORED VISA","theme":"aus","source":"Migration rules from 1 July 2024 (482, 494, 457). General information only, not migration advice","ask":"Which visa are you on?","slides":[
+ {"title":"Who this is for","points":["482, 494 and 457 visa holders","Who stop working for their sponsor"]},
+ {"title":"How long you have","points":["Up to 180 days at a time","No more than 365 days in total across the visa"]},
+ {"title":"What to do in that time","points":["Find a new sponsor","Apply for a different visa","Or leave Australia"]},
+ {"title":"Can you work?","points":["Yes, for other employers","Even outside your nominated occupation"]},
+ {"title":"Before you act","points":["Check your visa conditions on VEVO","Personal advice: a registered migration agent","Unfair treatment at work? Fair Work 13 13 94"]}]}]

@@ -1,0 +1,9 @@
+{"presenter":"man","mood":"good",
+"cards":[
+{"tag":"SPONSORED?","title":"Left your sponsor job?","face":"worried","say":"On a sponsored visa and lost your job?",
+ "points":[{"text":"Up to 180 days at a time","say":"You have time."},{"text":"Max 365 days over the whole visa","say":"But there's a total limit."}],"source":"Source: Migration rules from 1 July 2024. Not migration advice."},
+{"tag":"IN THAT TIME","title":"Your 3 options","face":"neutral","say":"In that time.",
+ "points":[{"text":"Find a new sponsor","say":"Find a new sponsor."},{"text":"Apply for a different visa","say":"Or another visa."},{"text":"Or leave Australia","say":"Or leave."}],"source":"Source: Migration rules from 1 July 2024. Not migration advice."},
+{"tag":"GOOD NEWS","title":"You can work meanwhile","face":"happy","say":"Good news.",
+ "points":[{"text":"Other employers are OK","say":"You can work elsewhere."},{"text":"Check VEVO, get proper advice","say":"Check VEVO first."}],"source":"Source: Migration rules from 1 July 2024. Not migration advice."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}

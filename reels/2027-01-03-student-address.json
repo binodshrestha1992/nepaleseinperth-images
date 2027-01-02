@@ -1,0 +1,9 @@
+{"presenter":"woman","mood":"good",
+"cards":[
+{"tag":"STUDENTS","title":"Moved house? 7 days!","face":"excited","say":"Student and just moved house?",
+ "points":[{"text":"Tell your uni or college in 7 days","say":"Tell your provider within a week."},{"text":"New phone or email too","say":"New number too."}],"source":"Source: visa condition 8533. Not migration advice."},
+{"tag":"WHY?","title":"It's a visa condition","face":"neutral","say":"Why?",
+ "points":[{"text":"Condition 8533 on most student visas","say":"It's a visa condition."},{"text":"Also within 7 days of arriving","say":"Also when you arrive."}],"source":"Source: visa condition 8533. Not migration advice."},
+{"tag":"HOW?","title":"Quick and easy","face":"happy","say":"How?",
+ "points":[{"text":"Update it in your student portal","say":"Use your student portal."},{"text":"Check your conditions on VEVO","say":"And check VEVO."}],"source":"Source: visa condition 8533. Not migration advice."}],
+"outro":{"dust_say":"Done!","say":"Follow for more. No gift needed. Just a follow!","title":"Follow for more!","joke":"No gift needed, just a follow 😄"}}
