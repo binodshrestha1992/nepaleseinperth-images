@@ -138,3 +138,9 @@ Format: date first posted | story (event) | key facts | follow-up allowed only i
 | 2 Jan | Skills assessment basics (39 assessing authorities; TRA/ANMAC/ACS/VETASSESS examples; find yours on Home Affairs list) — presenter reel + carousel FB/TikTok | DEWR, Home Affairs | Evergreen; other angles (specific occupations) OK |
 | 2 Jan | Paid in cash: legal, declare it, check payslip/tax/super/minimum wage — presenter reel FB/TikTok | ATO, Fair Work | Evergreen; 2 months |
 | 2 Jan (skipped) | Nepal: no strong fresh story checked; crime: none fresh | — | — |
+- 1 Jan 2027 (9 PM): Masterpiece Gifts BUSINESS app (Nepal shops) "We are coming soon" teaser: launch video + tour video, Nepali + English, FB + TikTok (8 posts). App NOT open yet: don't say it is open until Binod confirms. Files: business-launch/*-coming.mp4.
+| 2 Jan | Masterpiece Gifts "What can you do here?" slides with guest slide, FB + TikTok 10 AM (scheduled 1 Jan; motivation card moved to 9 AM) | masterpiecegifts.com | Binod asked; do not repeat |
+| 3 Jan | Two jobs: claim tax-free threshold ($18,200) from one payer, TFN declaration, tax bill risk — presenter reel + carousel FB/TikTok | ATO | Evergreen; 2 months |
+| 3 Jan | Sponsored (482/494/457) workers who leave sponsor: up to 180 days at a time, 365 total; new sponsor / other visa / leave; can work elsewhere — presenter reel + carousel FB/TikTok | Migration rules 1 Jul 2024 (legislation.gov.au, MinterEllison) | Evergreen; 2 months |
+| 3 Jan | Student visa condition 8533: tell provider of address/contact change within 7 days — presenter reel FB/TikTok | Condition 8533 (UWA student visa page) | Evergreen; 2 months |
+| 3 Jan (skipped) | WHM 88→120 days from 1 Mar 2027 (already posted 6 Dec; only a Feb deadline reminder later); Nepal: none strong; crime: none fresh | — | — |
